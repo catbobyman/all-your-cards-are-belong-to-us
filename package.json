@@ -1,0 +1,7 @@
+{
+  "name": "board-master",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "桌游高手：Rokid 眼镜上的牌局记录与出牌参谋",
+  "scripts": { "test": "node tests/ddz.test.js && node tests/xiangqi.test.js && node tests/coach.test.js && node tests/look.test.js" }
+}

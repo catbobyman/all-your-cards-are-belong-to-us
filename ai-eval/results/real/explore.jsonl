@@ -1,0 +1,264 @@
+{"round":1,"id":"Vwhite00001941_t0","ms":1432,"prep":18,"text":"{\"cards\":[\"大王\",\"C4\"]}","err":""}
+{"round":1,"id":"Vwhite00001741_dir","ms":1416,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00001741_t270","ms":1431,"prep":19,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vwhite00001741_t180","ms":2365,"prep":35,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vwhite00001741_t90","ms":2258,"prep":34,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vwhite00001741_t0","ms":2125,"prep":33,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vwhite00002141_t90","ms":1423,"prep":19,"text":"{\n \"cards\": []\n}","err":""}
+{"round":1,"id":"Vwhite00002141_t0","ms":1690,"prep":18,"text":"{\"cards\":[]}","err":""}
+{"round":1,"id":"Vwhite00001941_dir","ms":1326,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vwhite00001941_t270","ms":2282,"prep":18,"text":"{\"cards\":[\"大王\",\"C4\"]}","err":""}
+{"round":1,"id":"Vwhite00001941_t180","ms":2141,"prep":18,"text":"```json\n{\"cards\":[\"C4\",\"大王\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00001941_t90","ms":2092,"prep":17,"text":"{\"cards\":[\"C4\",\"大王\"]}","err":""}
+{"round":1,"id":"Vwhite00002341_t180","ms":1598,"prep":19,"text":"```json\n{\"cards\": [\"D3\", \"H8\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00002341_t90","ms":1603,"prep":15,"text":"{\"cards\":[\"H8\",\"D3\"]}","err":""}
+{"round":1,"id":"Vwhite00002341_t0","ms":1582,"prep":18,"text":"{\"cards\":[\"D3\",\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00002141_dir","ms":1547,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vwhite00002141_t270","ms":1381,"prep":19,"text":"{\"cards\":[]}","err":""}
+{"round":1,"id":"Vwhite00002141_t180","ms":1889,"prep":18,"text":"{\"cards\": [\"大王\"]}","err":""}
+{"round":1,"id":"Vwhite00002541_t270","ms":1532,"prep":18,"text":"{\"cards\":[\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00002541_t180","ms":1958,"prep":17,"text":"{\"cards\":[\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00002541_t90","ms":1862,"prep":21,"text":"{\"cards\":[\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00002541_t0","ms":2381,"prep":19,"text":"{\"cards\":[\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00002341_dir","ms":2084,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00002341_t270","ms":2005,"prep":19,"text":"{\"cards\":[\"D3\",\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00003001_t180","ms":1522,"prep":20,"text":"{\"cards\":[\"D2\"]}","err":""}
+{"round":1,"id":"Vwhite00003001_t90","ms":1490,"prep":18,"text":"{\"cards\":[\"D2\"]}","err":""}
+{"round":1,"id":"Vwhite00003001_t0","ms":1490,"prep":18,"text":"{\"cards\":[\"D2\"]}","err":""}
+{"round":1,"id":"Vwhite00002641_dir","ms":1424,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00002641_t270","ms":1542,"prep":16,"text":"{\"cards\":[\"HQ\",\"D4\",\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00002641_t180","ms":1647,"prep":19,"text":"{\"cards\":[\"H8\",\"D4\",\"HQ\"]}","err":""}
+{"round":1,"id":"Vwhite00002641_t90","ms":1732,"prep":18,"text":"{\"cards\":[\"SK\",\"H8\",\"D4\",\"HQ\"]}","err":""}
+{"round":1,"id":"Vwhite00002641_t0","ms":1473,"prep":19,"text":"{\"cards\":[\"HQ\",\"D4\",\"D4\",\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00002541_dir","ms":1458,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00003141_dir","ms":1382,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00003141_t270","ms":2264,"prep":19,"text":"{\"cards\":[\"D8\",\"DQ\",\"CA\",\"H5\",\"D2\",\"DJ\"]}","err":""}
+{"round":1,"id":"Vwhite00003141_t180","ms":1573,"prep":18,"text":"{\"cards\":[\"S6\",\"D2\",\"H5\",\"CA\",\"DQ\",\"D8\"]}","err":""}
+{"round":1,"id":"Vwhite00003141_t90","ms":1589,"prep":19,"text":"{\"cards\":[\"SA\",\"D2\",\"H5\",\"CA\",\"DQ\",\"D8\"]}","err":""}
+{"round":1,"id":"Vwhite00003141_t0","ms":1682,"prep":18,"text":"{\"cards\":[\"D8\",\"DQ\",\"CA\",\"H5\",\"D2\",\"小王\"]}","err":""}
+{"round":1,"id":"Vwhite00003001_t270","ms":1490,"prep":18,"text":"{\"cards\":[\"D2\"]}","err":""}
+{"round":1,"id":"Vwhite00003001_dir","ms":1275,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00003891_t90","ms":1557,"prep":18,"text":"{\"cards\":[\"CQ\",\"H4\",\"C10\",\"DK\",\"H7\",\"H6\"]}","err":""}
+{"round":1,"id":"Vwhite00003891_t0","ms":1746,"prep":21,"text":"{\"cards\":[\"H9\",\"H7\",\"SK\",\"C10\",\"H4\",\"CQ\"]}","err":""}
+{"round":1,"id":"Vwhite00003341_dir","ms":1666,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00003341_t270","ms":1424,"prep":18,"text":"{\"cards\":[\"H5\",\"D2\"]}","err":""}
+{"round":1,"id":"Vwhite00003341_t180","ms":1568,"prep":16,"text":"{\"cards\":[\"D2\",\"H5\"]}","err":""}
+{"round":1,"id":"Vwhite00003341_t90","ms":1391,"prep":17,"text":"{\"cards\":[\"D2\",\"H5\"]}","err":""}
+{"round":1,"id":"Vwhite00003341_t0","ms":1783,"prep":17,"text":"```json\n{\"cards\":[\"H5\",\"D2\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00004241_dir","ms":1459,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00004241_t270","ms":1533,"prep":17,"text":"{\"cards\":[\"C9\",\"H4\",\"SJ\"]}","err":""}
+{"round":1,"id":"Vwhite00004241_t180","ms":1575,"prep":17,"text":"```json\n{\"cards\":[\"小王\",\"CQ\",\"H4\",\"C10\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00004241_t90","ms":1525,"prep":17,"text":"{\"cards\":[\"C10\",\"H4\",\"CQ\"]}","err":""}
+{"round":1,"id":"Vwhite00004241_t0","ms":1633,"prep":17,"text":"{\"cards\":[\"C10\",\"H7\",\"S6\"]}","err":""}
+{"round":1,"id":"Vwhite00003891_t270","ms":1974,"prep":18,"text":"{\"cards\":[\"H6\",\"H7\",\"HK\",\"C10\",\"H4\",\"C9\"]}","err":""}
+{"round":1,"id":"Vwhite00003891_dir","ms":1501,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00003891_t180","ms":1679,"prep":21,"text":"{\"cards\":[\"S8\",\"H4\",\"C10\",\"HK\",\"H7\",\"H6\"]}","err":""}
+{"round":1,"id":"Vwhite00004741_t90","ms":1565,"prep":18,"text":"{\"cards\":[\"CJ\",\"SQ\",\"C2\",\"CK\",\"D6\",\"D10\"]}","err":""}
+{"round":1,"id":"Vwhite00004741_t0","ms":1629,"prep":21,"text":"{\"cards\":[\"D10\",\"D9\",\"HK\",\"C2\",\"SJ\",\"CJ\"]}","err":""}
+{"round":1,"id":"Vwhite00004641_dir","ms":1482,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00004641_t270","ms":1548,"prep":19,"text":"{\"cards\":[\"C2\",\"HQ\",\"CJ\"]}","err":""}
+{"round":1,"id":"Vwhite00004641_t180","ms":1625,"prep":16,"text":"{\"cards\":[\"CJ\",\"SQ\",\"C2\"]}","err":""}
+{"round":1,"id":"Vwhite00004641_t90","ms":1549,"prep":18,"text":"{\"cards\":[\"CJ\",\"SQ\",\"C2\"]}","err":""}
+{"round":1,"id":"Vwhite00004641_t0","ms":1708,"prep":17,"text":"```json\n{\"cards\":[\"C2\",\"SQ\",\"CQ\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00004891_t0","ms":1808,"prep":18,"text":"{\"cards\":[\"SA\",\"HA\",\"D10\",\"D6\",\"CK\",\"C2\",\"SQ\",\"CJ\"]}","err":""}
+{"round":1,"id":"Vwhite00004891_t90","ms":1632,"prep":18,"text":"{\"cards\":[\"CJ\",\"SQ\",\"C2\",\"CK\",\"D6\",\"D10\",\"SA\"]}","err":""}
+{"round":1,"id":"Vwhite00004741_t270","ms":3015,"prep":18,"text":"{\"cards\":[\"D10\",\"D9\",\"CK\",\"C2\",\"SQ\",\"CJ\"]}","err":""}
+{"round":1,"id":"Vwhite00004741_dir","ms":1250,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00004741_t180","ms":1966,"prep":18,"text":"{\"cards\":[\"CJ\",\"SQ\",\"C2\",\"CK\",\"D6\",\"D10\"]}","err":""}
+{"round":1,"id":"Vwhite00005441_t0","ms":1591,"prep":17,"text":"{\"cards\":[\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005091_t270","ms":1565,"prep":18,"text":"{\"cards\":[\"CK\",\"C2\",\"HQ\",\"CJ\"]}","err":""}
+{"round":1,"id":"Vwhite00005091_dir","ms":1492,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00005091_t180","ms":1842,"prep":16,"text":"{\"cards\":[\"JC\",\"QS\",\"C2\",\"KC\"]}","err":""}
+{"round":1,"id":"Vwhite00005091_t90","ms":1616,"prep":15,"text":"{\"cards\":[\"CJ\",\"SQ\",\"C2\",\"CK\"]}","err":""}
+{"round":1,"id":"Vwhite00005091_t0","ms":1564,"prep":19,"text":"{\"cards\":[\"CK\",\"C2\",\"SQ\",\"CJ\"]}","err":""}
+{"round":1,"id":"Vwhite00004891_t270","ms":1565,"prep":18,"text":"{\"cards\":[\"SA\",\"D10\",\"D9\",\"CK\",\"C2\",\"SQ\",\"CJ\"]}","err":""}
+{"round":1,"id":"Vwhite00004891_t180","ms":1832,"prep":18,"text":"```json\n{\"cards\":[\"CJ\",\"SQ\",\"C2\",\"CK\",\"D6\",\"D10\",\"SA\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00004891_dir","ms":1392,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00005441_t270","ms":3223,"prep":18,"text":"{\"cards\":[\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005541_t0","ms":1525,"prep":17,"text":"{\"cards\":[\"S2\",\"C6\",\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005441_dir","ms":1500,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vwhite00005441_t90","ms":1657,"prep":18,"text":"{\"cards\":[\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005441_t180","ms":1561,"prep":19,"text":"{\"cards\":[\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005691_t180","ms":1665,"prep":18,"text":"```json\n{\"cards\":[\"S9\",\"C6\",\"S2\",\"S8\",\"C3\",\"S4\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00005691_t90","ms":1725,"prep":17,"text":"{\"cards\":[\"S9\",\"C6\",\"S2\",\"S8\",\"C3\",\"S4\"]}","err":""}
+{"round":1,"id":"Vwhite00005691_t0","ms":1690,"prep":18,"text":"{\"cards\":[\"S4\",\"C3\",\"S8\",\"S2\",\"C9\",\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005541_dir","ms":1342,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00005541_t180","ms":1961,"prep":16,"text":"```json\n{\"cards\":[\"S9\",\"C9\",\"S2\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00005541_t270","ms":1483,"prep":17,"text":"{\"cards\":[\"S2\",\"C6\",\"H9\"]}","err":""}
+{"round":1,"id":"Vwhite00005541_t90","ms":1781,"prep":18,"text":"{\"cards\":[\"S9\",\"C6\",\"S2\"]}","err":""}
+{"round":1,"id":"Vwhite00006041_t0","ms":1507,"prep":18,"text":"```json\n{\"cards\":[\"HK\",\"HJ\",\"S7\",\"S6\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00005741_dir","ms":1541,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vwhite00005741_t270","ms":1789,"prep":19,"text":"{\"cards\":[\"S10\",\"S4\",\"C3\",\"S8\",\"S2\",\"C9\",\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005741_t180","ms":1540,"prep":18,"text":"{\"cards\":[\"S9\",\"C6\",\"S2\",\"S8\",\"C3\",\"S4\",\"S10\"]}","err":""}
+{"round":1,"id":"Vwhite00005741_t90","ms":1557,"prep":18,"text":"{\"cards\":[\"S9\",\"C6\",\"S2\",\"S8\",\"C3\",\"S4\",\"S10\"]}","err":""}
+{"round":1,"id":"Vwhite00005741_t0","ms":1811,"prep":22,"text":"{\"cards\":[\"S10\",\"S4\",\"C3\",\"S8\",\"S2\",\"C6\",\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005691_t270","ms":2008,"prep":17,"text":"{\"cards\":[\"S4\",\"C3\",\"S8\",\"S2\",\"C9\",\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00005691_dir","ms":1717,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00006341_t180","ms":1632,"prep":18,"text":"```json\n{\"cards\": [\"C8\", \"CJ\", \"C5\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00006341_t90","ms":1633,"prep":17,"text":"{\"cards\":[\"CQ\",\"CJ\",\"C5\"]}","err":""}
+{"round":1,"id":"Vwhite00006341_t0","ms":1575,"prep":17,"text":"{\"cards\":[\"C5\",\"DJ\",\"C9\"]}","err":""}
+{"round":1,"id":"Vwhite00006041_dir","ms":1283,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00006041_t180","ms":1791,"prep":17,"text":"{\"cards\":[\"S9\",\"S7\",\"HJ\",\"HK\"]}","err":""}
+{"round":1,"id":"Vwhite00006041_t270","ms":1499,"prep":18,"text":"{\"cards\":[\"HK\",\"HQ\",\"S7\",\"S9\"]}","err":""}
+{"round":1,"id":"Vwhite00006041_t90","ms":1509,"prep":16,"text":"{\"cards\":[\"S9\",\"S7\",\"HJ\",\"HK\"]}","err":""}
+{"round":1,"id":"Vwhite00006961_t0","ms":1688,"prep":20,"text":"{\"cards\":[\"C4\",\"H8\",\"H7\"]}","err":""}
+{"round":1,"id":"Vwhite00006491_t270","ms":1697,"prep":18,"text":"{\"cards\":[\"CQ\"]}","err":""}
+{"round":1,"id":"Vwhite00006491_dir","ms":1241,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vwhite00006491_t180","ms":1490,"prep":26,"text":"{\"cards\":[\"CQ\"]}","err":""}
+{"round":1,"id":"Vwhite00006491_t90","ms":1466,"prep":25,"text":"{\"cards\":[\"CQ\"]}","err":""}
+{"round":1,"id":"Vwhite00006491_t0","ms":1757,"prep":18,"text":"{\"cards\":[\"CQ\"]}","err":""}
+{"round":1,"id":"Vwhite00006341_t270","ms":1649,"prep":17,"text":"{\"cards\":[\"C5\",\"HJ\",\"CQ\"]}","err":""}
+{"round":1,"id":"Vwhite00006341_dir","ms":1508,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00007041_t180","ms":1599,"prep":18,"text":"```json\n{\"cards\":[\"H7\",\"H8\",\"C4\",\"S5\",\"D4\"]}\n```","err":""}
+{"round":1,"id":"Vwhite00007041_t90","ms":1524,"prep":18,"text":"{\"cards\":[\"H7\",\"H8\",\"C4\",\"S5\",\"D4\"]}","err":""}
+{"round":1,"id":"Vwhite00007041_t0","ms":1766,"prep":18,"text":"{\"cards\":[\"D4\",\"S5\",\"C4\",\"H8\",\"H7\"]}","err":""}
+{"round":1,"id":"Vwhite00006961_dir","ms":1341,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vwhite00006961_t270","ms":1474,"prep":18,"text":"{\"cards\":[\"C4\",\"H7\",\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00006961_t180","ms":1426,"prep":17,"text":"{\"cards\":[\"H7\",\"H8\",\"C4\"]}","err":""}
+{"round":1,"id":"Vwhite00006961_t90","ms":1486,"prep":22,"text":"{\"cards\":[\"C4\",\"H8\",\"H7\"]}","err":""}
+{"round":1,"id":"Vdim00001701_t0","ms":1540,"prep":17,"text":"```json\n{\"cards\":[\"HA\",\"DA\"]}\n```","err":""}
+{"round":1,"id":"Vdim00001521_t270","ms":1441,"prep":17,"text":"{\"cards\":[\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00001521_dir","ms":1285,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00001521_t0","ms":1868,"prep":15,"text":"{\"cards\":[\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00001521_t180","ms":1360,"prep":16,"text":"{\"cards\":[\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00001521_t90","ms":1351,"prep":16,"text":"{\"cards\":[\"D4\"]}","err":""}
+{"round":1,"id":"Vwhite00007041_t270","ms":1566,"prep":18,"text":"{\"cards\":[\"D4\",\"S5\",\"C4\",\"H7\",\"H8\"]}","err":""}
+{"round":1,"id":"Vwhite00007041_dir","ms":1374,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00001791_dir","ms":1217,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00001791_t180","ms":1441,"prep":17,"text":"{\"cards\":[\"D4\",\"S5\"]}","err":""}
+{"round":1,"id":"Vdim00001791_t90","ms":1757,"prep":19,"text":"{\"cards\":[\"D4\",\"HA\",\"S5\"]}","err":""}
+{"round":1,"id":"Vdim00001791_t0","ms":1826,"prep":16,"text":"{\"cards\":[\"S5\",\"HA\",\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00001701_dir","ms":1367,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00001701_t270","ms":1397,"prep":27,"text":"{\"cards\":[\"HA\"]}","err":""}
+{"round":1,"id":"Vdim00001701_t180","ms":1533,"prep":17,"text":"```json\n{\"cards\": [\"DA\", \"HA\"]}\n```","err":""}
+{"round":1,"id":"Vdim00001701_t90","ms":1466,"prep":17,"text":"{\"cards\":[\"D4\",\"HA\"]}","err":""}
+{"round":1,"id":"Vdim00002421_t0","ms":1409,"prep":16,"text":"{\"cards\":[\"H3\"]}","err":""}
+{"round":1,"id":"Vdim00002331_dir","ms":1242,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00002331_t270","ms":1400,"prep":17,"text":"{\"cards\":[\"CQ\",\"H3\"]}","err":""}
+{"round":1,"id":"Vdim00002331_t180","ms":1400,"prep":16,"text":"{\"cards\": [\"H5\", \"CQ\"]}","err":""}
+{"round":1,"id":"Vdim00002331_t90","ms":1474,"prep":17,"text":"{\"cards\":[\"H3\",\"CQ\"]}","err":""}
+{"round":1,"id":"Vdim00002331_t0","ms":1591,"prep":17,"text":"{\"cards\":[\"CQ\",\"H3\"]}","err":""}
+{"round":1,"id":"Vdim00001791_t270","ms":1516,"prep":17,"text":"{\"cards\":[\"S5\",\"D3\"]}","err":""}
+{"round":1,"id":"Vdim00002691_dir","ms":1449,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00002691_t180","ms":1698,"prep":18,"text":"{\"cards\":[\"H8\",\"CK\"]}","err":""}
+{"round":1,"id":"Vdim00002691_t270","ms":1491,"prep":17,"text":"{\"cards\":[\"CK\",\"H8\"]}","err":""}
+{"round":1,"id":"Vdim00002691_t90","ms":1375,"prep":16,"text":"{\"cards\":[\"H8\",\"CK\"]}","err":""}
+{"round":1,"id":"Vdim00002691_t0","ms":1399,"prep":18,"text":"{\"cards\":[\"CK\",\"H8\"]}","err":""}
+{"round":1,"id":"Vdim00002421_dir","ms":1233,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vdim00002421_t270","ms":1442,"prep":17,"text":"{\"cards\":[\"H3\"]}","err":""}
+{"round":1,"id":"Vdim00002421_t180","ms":1750,"prep":17,"text":"{\"cards\":[\"H3\"]}","err":""}
+{"round":1,"id":"Vdim00002421_t90","ms":1808,"prep":17,"text":"{\"cards\":[\"H5\"]}","err":""}
+{"round":1,"id":"Vdim00003051_t0","ms":1600,"prep":16,"text":"```json\n{\"cards\":[\"D7\",\"SA\"]}\n```","err":""}
+{"round":1,"id":"Vdim00002781_dir","ms":1342,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vdim00002781_t270","ms":1340,"prep":19,"text":"{\"cards\":[\"H8\"]}","err":""}
+{"round":1,"id":"Vdim00002781_t90","ms":1867,"prep":25,"text":"{\"cards\":[\"H8\"]}","err":""}
+{"round":1,"id":"Vdim00002781_t180","ms":1815,"prep":18,"text":"{\"cards\":[\"H8\"]}","err":""}
+{"round":1,"id":"Vdim00002781_t0","ms":1508,"prep":25,"text":"```json\n{\"cards\":[\"H8\"]}\n```","err":""}
+{"round":1,"id":"Vdim00003411_dir","ms":1442,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00003411_t270","ms":1558,"prep":17,"text":"{\"cards\":[\"C3\",\"DK\"]}","err":""}
+{"round":1,"id":"Vdim00003411_t180","ms":1450,"prep":16,"text":"{\"cards\":[\"DK\",\"C3\"]}","err":""}
+{"round":1,"id":"Vdim00003411_t90","ms":1417,"prep":16,"text":"{\"cards\":[\"DK\",\"C3\"]}","err":""}
+{"round":1,"id":"Vdim00003411_t0","ms":1541,"prep":17,"text":"{\"cards\":[\"C3\",\"C5\",\"DK\"]}","err":""}
+{"round":1,"id":"Vdim00003051_dir","ms":1383,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00003051_t270","ms":1550,"prep":16,"text":"{\"cards\":[\"D7\",\"S4\"]}","err":""}
+{"round":1,"id":"Vdim00003051_t180","ms":1408,"prep":17,"text":"{\"cards\":[\"S4\",\"D7\"]}","err":""}
+{"round":1,"id":"Vdim00003051_t90","ms":1500,"prep":16,"text":"{\"cards\":[\"S4\",\"D7\"]}","err":""}
+{"round":1,"id":"Vdim00003681_t0","ms":1616,"prep":17,"text":"{\"cards\":[\"D8\",\"D2\",\"SQ\",\"H9\"]}","err":""}
+{"round":1,"id":"Vdim00003551_t270","ms":1933,"prep":17,"text":"{\"cards\":[\"H9\"]}","err":""}
+{"round":1,"id":"Vdim00003551_dir","ms":1374,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00003551_t180","ms":1692,"prep":17,"text":"{\"cards\":[\"H9\"]}","err":""}
+{"round":1,"id":"Vdim00003551_t90","ms":1441,"prep":17,"text":"{\"cards\":[\"H9\"]}","err":""}
+{"round":1,"id":"Vdim00003551_t0","ms":1559,"prep":16,"text":"{\"cards\":[\"H9\"]}","err":""}
+{"round":1,"id":"Vdim00003771_t270","ms":1576,"prep":16,"text":"{\"cards\":[\"SQ\",\"H6\"]}","err":""}
+{"round":1,"id":"Vdim00003771_dir","ms":1391,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vdim00003771_t180","ms":1518,"prep":17,"text":"{\"cards\":[\"SQ\"]}","err":""}
+{"round":1,"id":"Vdim00003771_t90","ms":1871,"prep":20,"text":"{\"cards\":[\"H9\",\"SQ\"]}","err":""}
+{"round":1,"id":"Vdim00003771_t0","ms":1950,"prep":16,"text":"{\"cards\":[\"SQ\",\"H9\"]}","err":""}
+{"round":1,"id":"Vdim00003681_dir","ms":1509,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00003681_t270","ms":1500,"prep":16,"text":"{\"cards\":[\"D8\",\"D2\",\"SQ\",\"H9\"]}","err":""}
+{"round":1,"id":"Vdim00003681_t90","ms":1910,"prep":17,"text":"{\"cards\":[\"H9\",\"SQ\",\"D2\",\"D8\"]}","err":""}
+{"round":1,"id":"Vdim00003681_t180","ms":1676,"prep":16,"text":"{\"cards\":[\"H9\",\"D2\",\"D8\"]}","err":""}
+{"round":1,"id":"Vdim00004451_t0","ms":1642,"prep":16,"text":"{\"cards\":[\"S9\",\"S6\",\"D3\",\"SJ\",\"C4\"]}","err":""}
+{"round":1,"id":"Vdim00003971_t270","ms":1526,"prep":16,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vdim00003971_dir","ms":1318,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00003971_t180","ms":1782,"prep":26,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vdim00003971_t90","ms":1625,"prep":25,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vdim00003971_t0","ms":1949,"prep":17,"text":"{\"cards\":[\"C4\"]}","err":""}
+{"round":1,"id":"Vdim00004721_t270","ms":1384,"prep":16,"text":"{\"cards\":[\"H7\",\"SA\",\"DA\"]}","err":""}
+{"round":1,"id":"Vdim00004721_dir","ms":1209,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00004721_t180","ms":1516,"prep":17,"text":"```json\n{\"cards\":[\"SA\",\"DA\",\"H7\"]}\n```","err":""}
+{"round":1,"id":"Vdim00004721_t90","ms":1400,"prep":17,"text":"{\"cards\":[\"S4\",\"HA\",\"SA\",\"H7\"]}","err":""}
+{"round":1,"id":"Vdim00004721_t0","ms":1425,"prep":16,"text":"{\"cards\":[\"H7\",\"SA\",\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00004451_dir","ms":1266,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vdim00004451_t270","ms":1650,"prep":17,"text":"{\"cards\":[\"S6\",\"S9\",\"D3\",\"DJ\",\"C4\"]}","err":""}
+{"round":1,"id":"Vdim00004451_t180","ms":1943,"prep":22,"text":"```json\n{\"cards\":[\"C4\",\"DJ\",\"D3\",\"S6\",\"S9\"]}\n```","err":""}
+{"round":1,"id":"Vdim00004451_t90","ms":1740,"prep":12,"text":"{\"cards\":[\"C4\",\"BJ\",\"D3\",\"S6\",\"S9\"]}","err":""}
+{"round":1,"id":"Vdim00004991_t270","ms":1833,"prep":17,"text":"{\"cards\":[\"SK\",\"C9\"]}","err":""}
+{"round":1,"id":"Vdim00005171_t0","ms":1509,"prep":16,"text":"{\"cards\":[\"D4\",\"H9\",\"HJ\",\"SK\",\"C6\"]}","err":""}
+{"round":1,"id":"Vdim00004991_dir","ms":1509,"text":"{\"top\":\"右\"}","err":""}
+{"round":1,"id":"Vdim00004991_t90","ms":1791,"prep":17,"text":"{\"cards\":[\"C6\",\"SK\"]}","err":""}
+{"round":1,"id":"Vdim00004991_t0","ms":1925,"prep":16,"text":"```json\n{\"cards\":[\"SK\",\"C9\"]}\n```","err":""}
+{"round":1,"id":"Vdim00004991_t180","ms":1563,"prep":19,"text":"{\"cards\":[\"SK\",\"C6\"]}","err":""}
+{"round":1,"id":"Vdim00005261_t90","ms":1450,"prep":16,"text":"{\"cards\":[\"C6\",\"SK\",\"HJ\",\"D6\",\"D4\",\"D10\"]}","err":""}
+{"round":1,"id":"Vdim00005171_dir","ms":1691,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00005261_t0","ms":1608,"prep":15,"text":"{\"cards\":[\"D10\",\"D4\",\"HJ\",\"SK\",\"C6\"]}","err":""}
+{"round":1,"id":"Vdim00005171_t270","ms":1926,"prep":17,"text":"{\"cards\":[\"D4\",\"H9\",\"HJ\",\"SK\",\"C9\"]}","err":""}
+{"round":1,"id":"Vdim00005171_t180","ms":1542,"prep":16,"text":"{\"cards\":[\"C9\",\"SJ\",\"HJ\",\"H6\",\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00005171_t90","ms":1625,"prep":17,"text":"{\"cards\":[\"C6\",\"SK\",\"HJ\",\"H6\",\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00005351_dir","ms":1609,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00005351_t270","ms":1584,"prep":25,"text":"{\"cards\":[\"H6\",\"H9\",\"SK\",\"C9\"]}","err":""}
+{"round":1,"id":"Vdim00005621_t0","ms":1350,"prep":16,"text":"{\"cards\":[\"C6\"]}","err":""}
+{"round":1,"id":"Vdim00005351_t180","ms":1474,"prep":17,"text":"```json\n{\"cards\":[\"C6\",\"SK\",\"HJ\",\"H9\"]}\n```","err":""}
+{"round":1,"id":"Vdim00005351_t90","ms":1450,"prep":16,"text":"{\"cards\":[\"C6\",\"CK\",\"HJ\",\"H6\"]}","err":""}
+{"round":1,"id":"Vdim00005351_t0","ms":1508,"prep":16,"text":"{\"cards\":[\"H6\",\"SJ\",\"C6\"]}","err":""}
+{"round":1,"id":"Vdim00005261_t270","ms":1783,"prep":17,"text":"{\"cards\":[\"D10\",\"D4\",\"HJ\",\"SK\",\"C9\"]}","err":""}
+{"round":1,"id":"Vdim00005261_dir","ms":1316,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00005261_t180","ms":1583,"prep":17,"text":"{\"cards\":[\"C6\",\"SK\",\"HJ\",\"D6\",\"D4\",\"D10\"]}","err":""}
+{"round":1,"id":"Vyellow00002441_t0","ms":2374,"prep":18,"text":"{\n \"cards\": [\n \"HA\",\n \"S9\",\n \"C9\",\n \"C8\",\n \"D2\",\n \"S6\",\n \"H5\",\n \"DQ\",\n \"D8\",\n \"JOKER\",\n \"JOKER\",\n \"HK\",\n \"HJ\",\n \"C5\",\n \"S4\",\n \"C3\",\n \"DA\",\n \"S3\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00002441_t25","ms":2008,"prep":17,"text":"{\"cards\":[\"D4\",\"H10\",\"C9\",\"D2\",\"S6\",\"H5\",\"DQ\",\"D8\",\"JOKER\",\"HK\",\"HJ\",\"C5\",\"S4\",\"C3\",\"D4\"]}","err":""}
+{"round":1,"id":"Vdim00005621_dir","ms":1201,"text":"{\"top\":\"左\"}","err":""}
+{"round":1,"id":"Vdim00005621_t180","ms":1883,"prep":24,"text":"{\"cards\":[\"C6\"]}","err":""}
+{"round":1,"id":"Vdim00005621_t270","ms":1742,"prep":15,"text":"{\"cards\":[\"C6\"]}","err":""}
+{"round":1,"id":"Vdim00005621_t90","ms":1508,"prep":16,"text":"{\"cards\":[\"C6\"]}","err":""}
+{"round":1,"id":"Vyellow00002511_t50","ms":2366,"prep":17,"text":"{\"cards\":[\"SA\",\"H9\",\"C6\",\"D3\",\"S2\",\"H6\",\"H5\",\"DQ\",\"D8\",\"JOKER\",\"HK\",\"HJ\",\"C5\",\"C4\",\"S3\",\"D4\"]}","err":""}
+{"round":1,"id":"Vyellow00002511_t25","ms":2273,"prep":18,"text":"{\n \"cards\": [\n \"DA\",\n \"H9\",\n \"C9\",\n \"D2\",\n \"S6\",\n \"H5\",\n \"DQ\",\n \"D8\",\n \"小王\",\n \"HK\",\n \"HJ\",\n \"C5\",\n \"S4\",\n \"S3\",\n \"D4\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00002511_t0","ms":2849,"prep":18,"text":"{\n \"cards\": [\n \"HA\",\n \"S10\",\n \"H9\",\n \"C9\",\n \"D2\",\n \"S6\",\n \"H5\",\n \"DQ\",\n \"D8\",\n \"小王\",\n \"HK\",\n \"HJ\",\n \"C5\",\n \"S4\",\n \"S3\",\n \"D4\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00002441_box","ms":1858,"text":"{\"box\":[203,65,798,726]}","err":""}
+{"round":1,"id":"Vyellow00002441_t50","ms":2532,"prep":18,"text":"{\n \"cards\": [\n \"HA\",\n \"S9\",\n \"C6\",\n \"D2\",\n \"S6\",\n \"H5\",\n \"DQ\",\n \"D8\",\n \"小王\",\n \"HK\",\n \"HJ\",\n \"C5\",\n \"C4\",\n \"D4\",\n \"D3\",\n \"S3\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00004121_t50","ms":2383,"prep":17,"text":"{\n \"cards\": [\n \"JOKER\",\n \"HA\",\n \"SA\",\n \"SK\",\n \"HQ\",\n \"HJ\",\n \"H9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"C4\",\n \"S4\",\n \"S3\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00004121_box","ms":1558,"text":"{\"box\": [375, 300, 812, 865]}","err":""}
+{"round":1,"id":"Vyellow00004121_t25","ms":2142,"prep":16,"text":"{\"cards\":[\"JOKER\",\"H4\",\"S4\",\"HK\",\"HQ\",\"HJ\",\"S9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\",\"D4\",\"C4\",\"S3\"]}","err":""}
+{"round":1,"id":"Vyellow00004121_t0","ms":1750,"prep":13,"text":"{\"cards\":[\"JOKER\",\"HA\",\"SA\",\"HK\",\"SQ\",\"HJ\",\"S9\",\"D9\",\"D8\",\"S6\",\"HJ\",\"C5\",\"D4\",\"C4\",\"S3\"]}","err":""}
+{"round":1,"id":"Vyellow00002511_box","ms":1549,"text":"```json\n{\"box\": [214, 85, 800, 752]}\n```","err":""}
+{"round":1,"id":"Vyellow00004261_t25","ms":2809,"prep":16,"text":"{\n \"cards\": [\n \"JOKER\",\n \"HA\",\n \"SA\",\n \"HK\",\n \"SQ\",\n \"HJ\",\n \"DJ\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"D4\",\n \"CA\",\n \"S3\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00004261_t0","ms":2536,"prep":22,"text":"{\n \"cards\": [\n \"JOKER\",\n \"HA\",\n \"SA\",\n \"SK\",\n \"SQ\",\n \"H8\",\n \"HJ\",\n \"CJ\",\n \"D6\",\n \"H6\",\n \"S8\",\n \"S9\",\n \"H5\",\n \"C5\",\n \"D4\",\n \"C4\",\n \"S3\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00004191_box","ms":1499,"text":"{\"box\": [320, 556, 700, 998]}","err":""}
+{"round":1,"id":"Vyellow00004191_t50","ms":2517,"prep":17,"text":"{\"cards\":[\"JOKER\",\"HA\",\"SA\",\"SK\",\"HQ\",\"HJ\",\"CJ\",\"D9\",\"D8\",\"S6\",\"C5\",\"D5\",\"H4\",\"C4\",\"S3\"]}","err":""}
+{"round":1,"id":"Vyellow00004191_t25","ms":2474,"prep":17,"text":"{\n \"cards\": [\n \"JOKER\",\n \"HA\",\n \"SA\",\n \"SK\",\n \"SQ\",\n \"SJ\",\n \"S10\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"D4\",\n \"CA\",\n \"S2\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00004191_t0","ms":2173,"prep":18,"text":"{\n \"cards\": [\n \"JOKER\",\n \"HA\",\n \"SA\",\n \"HK\",\n \"SQ\",\n \"HJ\",\n \"DJ\",\n \"C9\",\n \"D8\",\n \"S6\",\n \"C5\",\n \"H5\",\n \"C4\",\n \"S4\",\n \"S3\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00004401_box","ms":1683,"text":"{\"box\": [340, 420, 846, 985]}","err":""}
+{"round":1,"id":"Vyellow00004401_t50","ms":2241,"prep":18,"text":"{\"cards\":[\"S2\",\"DA\",\"S4\",\"HK\",\"SQ\",\"S7\",\"S6\",\"S5\",\"H3\",\"HJ\",\"C9\",\"D8\",\"S6\",\"H5\",\"C5\",\"D4\",\"C4\",\"S3\"]}","err":""}
+{"round":1,"id":"Vyellow00004401_t25","ms":2391,"prep":18,"text":"{\n \"cards\": [\n \"D2\",\n \"JOKER\",\n \"HA\",\n \"SA\",\n \"HK\",\n \"SQ\",\n \"DJ\",\n \"HJ\",\n \"S7\",\n \"D6\",\n \"S9\",\n \"D5\",\n \"C5\",\n \"D4\",\n \"C4\",\n \"S3\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00004401_t0","ms":1867,"prep":17,"text":"{\"cards\":[\"D2\",\"小王\",\"HA\",\"SA\",\"HK\",\"SQ\",\"HJ\",\"DJ\",\"D9\",\"H9\",\"S9\",\"H5\",\"C5\",\"D4\",\"C4\",\"S3\"]}","err":""}
+{"round":1,"id":"Vyellow00004261_box","ms":1492,"text":"{\"box\":[326,400,722,998]}","err":""}
+{"round":1,"id":"Vyellow00004261_t50","ms":2807,"prep":18,"text":"{\n \"cards\": [\n \"H3\",\n \"S9\",\n \"S8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"D4\",\n \"C4\",\n \"S3\",\n \"HJ\",\n \"H8\",\n \"SK\",\n \"SA\",\n \"H4\",\n \"JOKER\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00005381_t0","ms":1790,"prep":18,"text":"{\"cards\":[\"HA\",\"SA\",\"HK\",\"HQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\"]}","err":""}
+{"round":1,"id":"Vyellow00005171_box","ms":1491,"text":"{\"box\": [375, 356, 900, 975]}","err":""}
+{"round":1,"id":"Vyellow00005171_t25","ms":2340,"prep":18,"text":"{\n \"cards\": [\n \"HA\",\n \"SA\",\n \"HK\",\n \"H8\",\n \"HQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"D4\",\n \"C4\",\n \"C4\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00005171_t50","ms":2042,"prep":16,"text":"{\"cards\":[\"HA\",\"SA\",\"HK\",\"H3\",\"HQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\",\"D4\",\"C4\"]}","err":""}
+{"round":1,"id":"Vyellow00005171_t0","ms":2449,"prep":20,"text":"{\n \"cards\": [\n \"HA\",\n \"SA\",\n \"HK\",\n \"S6\",\n \"HQ\",\n \"HJ\",\n \"C6\",\n \"D6\",\n \"D9\",\n \"D8\",\n \"S9\",\n \"H5\",\n \"C5\",\n \"D5\",\n \"D4\",\n \"C4\",\n \"C4\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00005521_t50","ms":2083,"prep":17,"text":"{\"cards\":[\"HK\",\"SQ\",\"DQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\"]}","err":""}
+{"round":1,"id":"Vyellow00005521_t25","ms":2016,"prep":17,"text":"{\"cards\":[\"HK\",\"SQ\",\"DQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\",\"C5\"]}","err":""}
+{"round":1,"id":"Vyellow00005521_t0","ms":2016,"prep":17,"text":"{\n \"cards\": [\n \"HK\",\n \"SQ\",\n \"DQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00005381_t50","ms":2775,"prep":17,"text":"{\"cards\":[\"HA\",\"SA\",\"HK\",\"HQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\"]}","err":""}
+{"round":1,"id":"Vyellow00005381_box","ms":1799,"text":"{\"box\": [348, 218, 875, 848]}","err":""}
+{"round":1,"id":"Vyellow00005381_t25","ms":2265,"prep":17,"text":"{\n \"cards\": [\n \"HA\",\n \"SA\",\n \"HK\",\n \"HQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00005591_box","ms":1517,"text":"{\"box\": [388, 327, 819, 999]}","err":""}
+{"round":1,"id":"Vyellow00005591_t25","ms":2225,"prep":17,"text":"{\n \"cards\": [\n \"HK\",\n \"SQ\",\n \"DQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00005591_t50","ms":1942,"prep":17,"text":"{\"cards\":[\"HK\",\"SQ\",\"DQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\"]}","err":""}
+{"round":1,"id":"Vyellow00005591_t0","ms":1999,"prep":17,"text":"{\"cards\":[\"HK\",\"SQ\",\"DQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\"]}","err":""}
+{"round":1,"id":"Vyellow00005521_box","ms":1808,"text":"{\"box\": [393, 98, 895, 875]}","err":""}
+{"round":1,"id":"Vyellow00005661_t0","ms":5816,"prep":17,"text":"{\n \"cards\": [\n \"HK\",\n \"SQ\",\n \"DQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"C?\"\n ]\n}\n\n注：最右侧一张牌（被拇指压住）仅露出部分梅花图案和数字“5”的下半部，但根据扇形排列和可见部分，它应为 C5；其后还有一张牌仅露出顶部一小角，花色为梅花，点数完全不可见，故标记为 \"C?\" —— 但按题意“看不清的不要猜”，应剔除。\n\n重新严格按“只写真正看到的、能明确识别点数+花色”的牌：\n\n从左到右清晰可辨的牌：\n\n1. HK — 红桃K（左上角清晰）\n2. SQ — 黑桃Q（左上角清晰）\n3. DQ — 方块Q（左上角清晰）\n4. HJ — 红桃J（左上角清晰）\n5. C9 — 梅花9（左上角清晰）\n6. D9 — 方块9（左上角清晰）\n7. D8 — 方块8（左上角清晰）\n8. S6 — 黑桃6（左上角清晰）\n9. H5 — 红桃5（左上角清晰）\n10. C5 — 梅花5（左上角清晰，虽被拇指稍遮，但“5”和梅花符号完整可见）\n\n最右侧一张牌（在C5右边）仅露出极小一角，无任何点数或花色标识，无法识别 → 排除。\n\n因此最终答案：\n\n{\"cards\":[\"HK\",\"SQ\",\"DQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H5\",\"C5\"]}","err":""}
+{"round":1,"id":"Vyellow00005661_box","ms":1524,"text":"{\"box\":[400,346,842,1000]}","err":""}
+{"round":1,"id":"Vyellow00005661_t50","ms":2107,"prep":18,"text":"{\n \"cards\": [\n \"HK\",\n \"SQ\",\n \"DQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"C5\"\n ]\n}","err":""}
+{"round":1,"id":"Vyellow00005661_t25","ms":1874,"prep":18,"text":"{\"cards\":[\"HK\",\"SQ\",\"DQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"C5\"]}","err":""}

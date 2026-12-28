@@ -1,0 +1,24 @@
+{"round": 1, "id": "GN1000", "ms": 7551, "text": "", "err": "", "game": {"win": false, "seat": 0, "calls": 6, "junk": 0, "max": 1449, "ms": [1382, 1262, 1204, 1090, 1164, 1449], "plays": 26}}
+{"round": 1, "id": "GL1001", "ms": 4397, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 4, "junk": 0, "max": 1166, "ms": [1049, 1041, 1166, 1141], "plays": 19}}
+{"round": 1, "id": "GL1000", "ms": 11113, "text": "", "err": "", "game": {"win": false, "seat": 0, "calls": 9, "junk": 0, "max": 1541, "ms": [1541, 820, 1283, 1241, 1188, 1366, 1208, 1216, 1250], "plays": 41}}
+{"round": 1, "id": "GN1001", "ms": 5263, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 4, "junk": 0, "max": 1422, "ms": [1422, 1308, 1250, 1283], "plays": 16}}
+{"round": 1, "id": "GL1002", "ms": 11106, "text": "", "err": "", "game": {"win": true, "seat": 0, "calls": 9, "junk": 0, "max": 1417, "ms": [1332, 1417, 1165, 1167, 1191, 1166, 1276, 1075, 1317], "plays": 49}}
+{"round": 1, "id": "GL1003", "ms": 4399, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 4, "junk": 0, "max": 1208, "ms": [1083, 933, 1208, 1175], "plays": 31}}
+{"round": 1, "id": "GN1003", "ms": 7103, "text": "", "err": "", "game": {"win": true, "seat": 1, "calls": 6, "junk": 0, "max": 1425, "ms": [1083, 1425, 1224, 1333, 1250, 788], "plays": 29}}
+{"round": 1, "id": "GN1002", "ms": 11408, "text": "", "err": "", "game": {"win": false, "seat": 0, "calls": 9, "junk": 0, "max": 1459, "ms": [1459, 1458, 1158, 1416, 1175, 1217, 1108, 1117, 1300], "plays": 41}}
+{"round": 1, "id": "GL1004", "ms": 11908, "text": "", "err": "", "game": {"win": true, "seat": 0, "calls": 10, "junk": 0, "max": 1383, "ms": [1025, 1300, 1067, 1359, 1158, 1167, 1383, 1083, 1275, 1091], "plays": 49}}
+{"round": 1, "id": "GL1005", "ms": 11164, "text": "", "err": "", "game": {"win": true, "seat": 1, "calls": 9, "junk": 0, "max": 1525, "ms": [1099, 1133, 1141, 1442, 1167, 1358, 1050, 1525, 1249], "plays": 53}}
+{"round": 1, "id": "GN1004", "ms": 11493, "text": "", "err": "", "game": {"win": true, "seat": 0, "calls": 10, "junk": 0, "max": 1650, "ms": [851, 1051, 891, 1175, 1133, 1184, 1209, 1266, 1650, 1083], "plays": 37}}
+{"round": 1, "id": "GL1006", "ms": 6085, "text": "", "err": "", "game": {"win": true, "seat": 0, "calls": 5, "junk": 0, "max": 1391, "ms": [1277, 1391, 1175, 1058, 1184], "plays": 34}}
+{"round": 1, "id": "GN1006", "ms": 7455, "text": "", "err": "", "game": {"win": true, "seat": 0, "calls": 6, "junk": 0, "max": 1508, "ms": [1363, 1508, 1100, 1276, 1116, 1092], "plays": 25}}
+{"round": 1, "id": "GN1005", "ms": 10708, "text": "", "err": "", "game": {"win": true, "seat": 1, "calls": 8, "junk": 0, "max": 1625, "ms": [1583, 1058, 1342, 1367, 1100, 1450, 1183, 1625], "plays": 45}}
+{"round": 1, "id": "GL1008", "ms": 4255, "text": "", "err": "", "game": {"win": false, "seat": 0, "calls": 4, "junk": 0, "max": 1192, "ms": [1083, 879, 1192, 1101], "plays": 23}}
+{"round": 1, "id": "GL1009", "ms": 1166, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 1, "junk": 0, "max": 1166, "ms": [1166], "plays": 10}}
+{"round": 1, "id": "GL1007", "ms": 9576, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 8, "junk": 0, "max": 1433, "ms": [1141, 1167, 1167, 1433, 1292, 1126, 1158, 1092], "plays": 43}}
+{"round": 1, "id": "GN1008", "ms": 7054, "text": "", "err": "", "game": {"win": false, "seat": 0, "calls": 6, "junk": 0, "max": 1285, "ms": [1192, 950, 1285, 1171, 1249, 1207], "plays": 29}}
+{"round": 1, "id": "GN1007", "ms": 9736, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 8, "junk": 0, "max": 1395, "ms": [1183, 1092, 1300, 1083, 1182, 1226, 1275, 1395], "plays": 31}}
+{"round": 1, "id": "GN1009", "ms": 1212, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 1, "junk": 0, "max": 1212, "ms": [1212], "plays": 10}}
+{"round": 1, "id": "GL1010", "ms": 6599, "text": "", "err": "", "game": {"win": false, "seat": 0, "calls": 5, "junk": 0, "max": 1565, "ms": [1565, 1399, 1174, 1303, 1158], "plays": 26}}
+{"round": 1, "id": "GN1011", "ms": 6921, "text": "", "err": "", "game": {"win": false, "seat": 1, "calls": 6, "junk": 0, "max": 1274, "ms": [1274, 1199, 809, 1174, 1241, 1224], "plays": 25}}
+{"round": 1, "id": "GL1011", "ms": 10944, "text": "", "err": "", "game": {"win": true, "seat": 1, "calls": 9, "junk": 0, "max": 1515, "ms": [1307, 1215, 1111, 1157, 1265, 1158, 1034, 1182, 1515], "plays": 38}}
+{"round": 1, "id": "GN1010", "ms": 12334, "text": "", "err": "", "game": {"win": false, "seat": 0, "calls": 10, "junk": 0, "max": 1665, "ms": [1383, 1082, 1232, 1311, 1057, 1665, 899, 1342, 1173, 1190], "plays": 38}}

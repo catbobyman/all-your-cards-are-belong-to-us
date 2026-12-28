@@ -1,0 +1,5 @@
+{
+  "pages": ["pages/index/index"],
+  "permissions": ["INTERNET"],
+  "window": { "navigationBarTitleText": "桌游AI测试" }
+}

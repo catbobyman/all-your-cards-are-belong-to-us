@@ -1,0 +1,95 @@
+{"round": 2, "id": "Vwhite00001941_turn", "ms": 1475, "text": "{\"cards\":[\"C4\",\"大王\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00001741_turn", "ms": 1284, "text": "{\"cards\":[\"C4\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00002541_turn", "ms": 1417, "text": "{\"cards\":[\"H8\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00002341_turn", "ms": 1341, "text": "{\"cards\":[\"H8\",\"D3\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00002141_turn", "ms": 1225, "text": "{\"cards\":[]}", "err": ""}
+{"round": 2, "id": "Vwhite00003141_turn", "ms": 1541, "text": "{\"cards\":[\"D2\",\"H5\",\"SA\",\"DQ\",\"D8\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00003001_turn", "ms": 1144, "text": "{\"cards\":[\"D2\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00002641_turn", "ms": 1283, "text": "{\"cards\":[\"H8\",\"D4\",\"HQ\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00004241_turn", "ms": 1301, "text": "{\"cards\":[]}", "err": ""}
+{"round": 2, "id": "Vwhite00003891_turn", "ms": 1557, "text": "{\"cards\":[\"S9\",\"CQ\",\"H4\",\"C10\",\"DK\",\"H7\",\"H6\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00003341_turn", "ms": 1120, "text": "{\"cards\":[\"D2\",\"H5\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00004891_turn", "ms": 1450, "text": "{\"cards\":[\"CJ\",\"SQ\",\"C2\",\"CK\",\"D6\",\"D10\",\"SA\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00004741_turn", "ms": 1625, "text": "{\"cards\":[\"SJ\",\"SQ\",\"C2\",\"CK\",\"D6\",\"D10\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00004641_turn", "ms": 1209, "text": "{\"cards\":[\"C2\",\"SQ\",\"CJ\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00005541_turn", "ms": 1266, "text": "{\"cards\":[\"S9\",\"C6\",\"S2\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00005441_turn", "ms": 1275, "text": "{\"cards\":[\"S9\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00005091_turn", "ms": 1292, "text": "{\"cards\":[\"CJ\",\"SQ\",\"C2\",\"CK\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00006041_turn", "ms": 1393, "text": "{\"cards\":[\"S9\",\"S7\",\"HJ\",\"HK\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00005741_turn", "ms": 1566, "text": "{\"cards\":[\"S9\",\"C6\",\"S2\",\"S8\",\"C3\",\"S4\",\"S10\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00005691_turn", "ms": 1367, "text": "{\"cards\":[\"S9\",\"C6\",\"S2\",\"S8\",\"C3\",\"S4\",\"S7\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00006491_turn", "ms": 1332, "text": "{\"cards\":[\"CQ\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00006341_turn", "ms": 1466, "text": "{\"cards\":[\"CQ\",\"CJ\",\"C5\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001521_full", "ms": 1746, "text": "```json\n{\"cards\":[\"D4\"]}\n```", "err": ""}
+{"round": 2, "id": "Vwhite00007041_turn", "ms": 1358, "text": "{\"cards\":[\"H7\",\"H8\",\"C4\",\"S5\",\"D4\"]}", "err": ""}
+{"round": 2, "id": "Vwhite00006961_turn", "ms": 1484, "text": "{\"cards\":[\"C4\",\"H8\",\"H7\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001521_turn", "ms": 1324, "text": "{\"cards\":[\"D4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001521_zoom", "ms": 1811, "text": "{\"cards\":[\"D4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001701_turn", "ms": 1170, "text": "{\"cards\":[\"DA\",\"HA\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001701_zoom", "ms": 1199, "text": "{\"cards\":[\"HA\",\"D4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001701_full", "ms": 1732, "text": "```json\n{\"cards\": [\"HA\", \"D4\"]}\n```", "err": ""}
+{"round": 2, "id": "Vdim00001791_turn", "ms": 1399, "text": "{\"cards\":[\"D4\",\"HA\",\"S5\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001791_zoom", "ms": 1479, "text": "{\"cards\":[\"S5\",\"H1\",\"D4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00001791_full", "ms": 1581, "text": "```json\n{\"cards\": [\"S5\", \"H4\", \"D4\"]}\n```", "err": ""}
+{"round": 2, "id": "Vdim00002331_turn", "ms": 1325, "text": "{\"cards\":[\"H3\",\"CQ\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002331_zoom", "ms": 1213, "text": "{\"cards\":[\"CQ\",\"H3\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002331_full", "ms": 1432, "text": "{\"cards\":[\"CQ\",\"H3\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002421_turn", "ms": 1116, "text": "{\"cards\":[\"H3\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002421_zoom", "ms": 1336, "text": "{\"cards\":[\"H3\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002421_full", "ms": 1448, "text": "```json\n{\"cards\":[\"H5\"]}\n```", "err": ""}
+{"round": 2, "id": "Vdim00002691_zoom", "ms": 1167, "text": "{\"cards\":[\"CK\",\"H8\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002691_full", "ms": 1570, "text": "```json\n{\"cards\":[\"CK\",\"H8\"]}\n```", "err": ""}
+{"round": 2, "id": "Vdim00002781_zoom", "ms": 1304, "text": "{\"cards\":[\"H8\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002781_full", "ms": 1696, "text": "{\"cards\":[\"H8\"]}", "err": ""}
+{"round": 2, "id": "Vdim00002691_turn", "ms": 1291, "text": "{\"cards\":[\"H8\",\"CK\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003051_zoom", "ms": 1657, "text": "{\"cards\":[\"D7\",\"SA\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003051_full", "ms": 1655, "text": "```json\n{\"cards\":[\"D7\",\"S4\"]}\n```", "err": ""}
+{"round": 2, "id": "Vdim00002781_turn", "ms": 1250, "text": "{\"cards\":[\"H8\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003411_full", "ms": 1824, "text": "{\"cards\":[\"C3\",\"C3\",\"DK\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003051_turn", "ms": 1357, "text": "{\"cards\":[\"S4\",\"D7\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003551_full", "ms": 1688, "text": "```json\n{\"cards\":[\"H9\"]}\n```", "err": ""}
+{"round": 2, "id": "Vdim00003411_turn", "ms": 1208, "text": "{\"cards\":[\"DK\",\"C3\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003411_zoom", "ms": 1366, "text": "{\"cards\":[\"C3\",\"C3\",\"DJ\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003681_full", "ms": 1750, "text": "{\"cards\":[\"D8\",\"D2\",\"SQ\",\"H6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003551_turn", "ms": 1142, "text": "{\"cards\":[\"H9\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003551_zoom", "ms": 1196, "text": "{\"cards\":[\"H9\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003681_turn", "ms": 1367, "text": "{\"cards\":[\"H9\",\"SQ\",\"D2\",\"D8\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003681_zoom", "ms": 1451, "text": "{\"cards\":[\"D8\",\"D2\",\"SQ\",\"H9\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003771_turn", "ms": 1337, "text": "{\"cards\":[\"H9\",\"SQ\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003771_zoom", "ms": 1458, "text": "{\"cards\":[\"SQ\",\"H6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003771_full", "ms": 1529, "text": "{\"cards\":[\"SQ\",\"H6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003971_turn", "ms": 1224, "text": "{\"cards\":[\"C4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003971_zoom", "ms": 1209, "text": "{\"cards\":[\"C4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00003971_full", "ms": 1693, "text": "{\"cards\":[\"C4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004451_zoom", "ms": 1408, "text": "{\"cards\":[\"S9\",\"S6\",\"D3\",\"DJ\",\"C4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004451_full", "ms": 1798, "text": "{\"cards\":[\"S9\",\"S6\",\"D3\",\"HJ\",\"C4\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004721_zoom", "ms": 1174, "text": "{\"cards\":[\"H7\",\"SA\",\"DA\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004721_full", "ms": 1555, "text": "{\"cards\":[\"H7\",\"SA\",\"DA\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004451_turn", "ms": 1351, "text": "{\"cards\":[\"C4\",\"SJ\",\"D3\",\"S6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004991_zoom", "ms": 1308, "text": "{\"cards\":[\"SK\",\"C9\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004991_full", "ms": 1763, "text": "{\"cards\":[\"SK\",\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004721_turn", "ms": 1233, "text": "{\"cards\":[\"S4\",\"AD\",\"AS\",\"H7\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005171_full", "ms": 1801, "text": "{\"cards\":[\"D4\",\"D4\",\"H9\",\"HJ\",\"SK\",\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00004991_turn", "ms": 1406, "text": "{\"cards\":[\"C6\",\"SK\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005261_full", "ms": 1734, "text": "{\"cards\":[\"D10\",\"D4\",\"HJ\",\"SK\",\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005171_turn", "ms": 1436, "text": "{\"cards\":[]}", "err": ""}
+{"round": 2, "id": "Vdim00005171_zoom", "ms": 1332, "text": "{\"cards\":[\"D4\",\"D4\",\"H6\",\"HJ\",\"SK\",\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005261_turn", "ms": 1505, "text": "{\"cards\":[\"C6\",\"SK\",\"HJ\",\"D6\",\"D4\",\"D10\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005261_zoom", "ms": 1388, "text": "{\"cards\":[\"D10\",\"D4\",\"HJ\",\"SK\",\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005351_turn", "ms": 1236, "text": "{\"cards\":[\"C6\",\"SK\",\"HJ\",\"H6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005351_zoom", "ms": 1450, "text": "{\"cards\":[\"H6\",\"HK\",\"C9\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005351_full", "ms": 1614, "text": "```json\n{\"cards\":[\"H6\",\"HJ\",\"C9\",\"CK\"]}\n```", "err": ""}
+{"round": 2, "id": "Vdim00005621_turn", "ms": 1292, "text": "{\"cards\":[\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005621_zoom", "ms": 1578, "text": "{\"cards\":[\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vdim00005621_full", "ms": 1467, "text": "{\"cards\":[\"C6\"]}", "err": ""}
+{"round": 2, "id": "Vyellow00002441_full", "ms": 2507, "text": "{\n \"cards\": [\n \"HA\",\n \"S4\",\n \"H9\",\n \"C9\",\n \"S6\",\n \"D2\",\n \"S6\",\n \"H5\",\n \"DQ\",\n \"D8\",\n \"小王\",\n \"HK\",\n \"HJ\",\n \"C5\",\n \"S5\",\n \"C4\",\n \"S3\",\n \"D4\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00004121_full", "ms": 1821, "text": "{\"cards\":[\"小王\",\"HA\",\"SA\",\"SK\",\"HQ\",\"HJ\",\"S9\",\"D9\",\"D8\",\"S6\",\"C5\",\"D5\",\"C4\",\"S4\",\"S3\"]}", "err": ""}
+{"round": 2, "id": "Vyellow00002511_full", "ms": 2145, "text": "{\"cards\":[\"HA\",\"HQ\",\"C9\",\"D2\",\"S6\",\"H5\",\"DQ\",\"JOKER\",\"HK\",\"HJ\",\"C5\",\"S4\",\"D4\",\"S3\"]}", "err": ""}
+{"round": 2, "id": "Vyellow00004261_full", "ms": 2336, "text": "{\n \"cards\": [\n \"小王\",\n \"HA\",\n \"SA\",\n \"SK\",\n \"SQ\",\n \"H8\",\n \"HJ\",\n \"D6\",\n \"D8\",\n \"S9\",\n \"H5\",\n \"C5\",\n \"D4\",\n \"C4\",\n \"S5\",\n \"S3\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00004191_full", "ms": 2211, "text": "{\n \"cards\": [\n \"JOKER\",\n \"HA\",\n \"SA\",\n \"HK\",\n \"SQ\",\n \"HJ\",\n \"H10\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"D5\",\n \"D4\",\n \"C4\",\n \"S3\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00005171_full", "ms": 2415, "text": "{\n \"cards\": [\n \"HA\",\n \"SA\",\n \"HK\",\n \"S9\",\n \"HQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\",\n \"D4\",\n \"C4\",\n \"C4\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00004401_full", "ms": 2583, "text": "{\n \"cards\": [\n \"D2\",\n \"小王\",\n \"HA\",\n \"SA\",\n \"HK\",\n \"SQ\",\n \"HJ\",\n \"DJ\",\n \"D9\",\n \"S9\",\n \"H8\",\n \"H5\",\n \"C5\",\n \"D5\",\n \"D4\",\n \"C4\",\n \"S3\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00005381_full", "ms": 1935, "text": "{\n \"cards\": [\n \"HA\",\n \"SA\",\n \"HK\",\n \"HQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00005591_full", "ms": 2015, "text": "{\n \"cards\": [\n \"HK\",\n \"SQ\",\n \"DQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00005521_full", "ms": 2231, "text": "{\n \"cards\": [\n \"HK\",\n \"SQ\",\n \"DQ\",\n \"HJ\",\n \"C9\",\n \"D9\",\n \"D8\",\n \"S6\",\n \"H5\",\n \"C5\"\n ]\n}", "err": ""}
+{"round": 2, "id": "Vyellow00005661_full", "ms": 1893, "text": "{\"cards\":[\"HK\",\"SQ\",\"DQ\",\"HJ\",\"C9\",\"D9\",\"D8\",\"S6\",\"H7\",\"C5\",\"C9\"]}", "err": ""}
