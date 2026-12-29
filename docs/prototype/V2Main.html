@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>第二版：可以试玩｜桌游高手原型</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+body{margin:0}
+button:focus-visible{outline:3px solid #f2b366;outline-offset:2px}
+html,body{height:100%;overflow:hidden;background:#000}#board{position:absolute;left:0;top:0;width:1760px;height:900px;transform-origin:0 0}</style>
+</head>
+<body>
+<div id="board" data-w="1760" data-h="900"></div>
+<template id="tpl"><div style="width:1760px;height:900px;box-sizing:border-box;display:flex;overflow:hidden;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;background:#1b1412">
+<main style="position:relative;width:1440px;height:900px;flex:none;overflow:hidden;isolation:isolate;background:#241a18">
+<div ref="{{world}}" style="position:absolute;left:0;top:0;width:1440px;height:900px">
+<svg aria-hidden="true" viewBox="-700 0 2840 900" style="position:absolute;left:-700px;top:0;width:2840px;height:900px"><rect x="-700" y="0" width="2840" height="900" fill="#241a18"></rect><path d="M-700 330H2140V360H-700Z" fill="#1c1413"></path><path d="M-560 60H-260V300H-560ZM1700 40H1960V310H1700Z" fill="#33262a"></path><path d="M560 60H880V270H560Z" fill="#2f2224"></path><path d="M580 80H860V250H580Z" fill="#3b2c2c"></path></svg>
+<div ref="{{bodyL}}" onPointerDown="{{grabL}}" style="position:absolute;left:70px;top:44px;width:400px;height:430px;cursor:grab;touch-action:none"><svg aria-hidden="true" viewBox="0 0 400 430" style="width:400px;height:430px;display:block"><path d="M10 430V400C10 292 62 262 142 240L200 266L258 240C338 262 390 292 390 400V430Z" fill="#3a4a6b"></path><path d="M142 240C160 262 180 272 200 272C220 272 240 262 258 240L286 250C262 296 228 312 200 312C172 312 138 296 114 250Z" fill="#2d3a56"></path><path d="M166 196H234V236C222 256 178 256 166 236Z" fill="#8f5f47"></path><path d="M138 112C138 66 164 44 200 44C236 44 262 66 262 112C262 160 232 206 200 206C168 206 138 160 138 112Z" fill="#b98263"></path><path d="M200 44C236 44 262 66 262 112C262 160 232 206 200 206C222 170 226 90 200 44Z" fill="#8f5f47" opacity="0.55"></path><path d="M132 118C126 60 156 26 202 26C250 26 274 60 268 118C262 96 250 84 236 80C206 90 170 88 150 78C140 88 136 100 132 118Z" fill="#171114"></path>
+<sc-for list="{{backsL}}" as="b" hint-placeholder-count="17"><g transform="{{b.tr}}"><rect x="176" y="296" width="48" height="70" rx="5" fill="#4d2427" stroke="#8d7468" stroke-width="2"></rect><path d="M186 308L214 354M214 308L186 354" stroke="#6d3b3c" stroke-width="2"></path></g></sc-for><path d="M158 372C164 356 186 352 200 360C214 352 236 356 242 372C246 392 230 404 200 404C170 404 154 392 158 372Z" fill="#b98263"></path></svg></div>
+<div ref="{{bodyR}}" onPointerDown="{{grabR}}" style="position:absolute;left:970px;top:44px;width:400px;height:430px;cursor:grab;touch-action:none"><svg aria-hidden="true" viewBox="0 0 400 430" style="width:400px;height:430px;display:block"><path d="M10 430V400C10 292 62 262 142 240L200 266L258 240C338 262 390 292 390 400V430Z" fill="#7a4a3a"></path><path d="M142 240C160 262 180 272 200 272C220 272 240 262 258 240L286 250C262 296 228 312 200 312C172 312 138 296 114 250Z" fill="#5f382c"></path><path d="M166 196H234V236C222 256 178 256 166 236Z" fill="#9a6b50"></path><path d="M138 112C138 66 164 44 200 44C236 44 262 66 262 112C262 160 232 206 200 206C168 206 138 160 138 112Z" fill="#c99676"></path><path d="M200 44C236 44 262 66 262 112C262 160 232 206 200 206C222 170 226 90 200 44Z" fill="#9a6b50" opacity="0.55"></path><path d="M124 214C112 150 118 24 200 24C282 24 288 150 276 214C262 206 262 150 258 112C250 92 226 84 208 66C196 88 160 92 144 110C138 150 140 206 124 214Z" fill="#171114"></path>
+<sc-for list="{{backsR}}" as="b" hint-placeholder-count="17"><g transform="{{b.tr}}"><rect x="176" y="296" width="48" height="70" rx="5" fill="#4d2427" stroke="#8d7468" stroke-width="2"></rect><path d="M186 308L214 354M214 308L186 354" stroke="#6d3b3c" stroke-width="2"></path></g></sc-for><path d="M158 372C164 356 186 352 200 360C214 352 236 356 242 372C246 392 230 404 200 404C170 404 154 392 158 372Z" fill="#c99676"></path></svg></div>
+<svg aria-hidden="true" viewBox="-700 0 2840 900" style="position:absolute;left:-700px;top:0;width:2840px;height:900px;pointer-events:none"><ellipse cx="720" cy="1010" rx="1230" ry="590" fill="#2a1a12"></ellipse><ellipse cx="720" cy="1024" rx="1210" ry="584" fill="#6a4329"></ellipse><ellipse cx="720" cy="1050" rx="1060" ry="560" fill="#5a3722"></ellipse></svg>
+<div style="position:absolute;left:254px;top:478px;height:96px;display:flex"><sc-for list="{{pileL}}" as="c" hint-placeholder-count="2"><span style="{{c.box}}"><span style="{{c.a}}">{{c.t}}</span><span style="{{c.b}}">{{c.s}}</span></span></sc-for></div><div style="position:absolute;right:254px;top:478px;height:96px;display:flex"><sc-for list="{{pileR}}" as="c" hint-placeholder-count="2"><span style="{{c.box}}"><span style="{{c.a}}">{{c.t}}</span><span style="{{c.b}}">{{c.s}}</span></span></sc-for></div>
+<div style="position:absolute;left:420px;width:600px;top:524px;height:96px;display:flex;justify-content:center"><sc-for list="{{pileM}}" as="c" hint-placeholder-count="2"><span style="{{c.box}}"><span style="{{c.a}}">{{c.t}}</span><span style="{{c.b}}">{{c.s}}</span></span></sc-for></div>
+<div style="position:absolute;left:0;right:0;top:730px;height:180px;display:flex;justify-content:center"><sc-for list="{{hand}}" as="c" hint-placeholder-count="17"><button onClick="{{c.tap}}" aria-pressed="{{c.on}}" aria-label="{{c.label}}" style="{{c.box}}"><span style="{{c.a}}">{{c.t}}</span><span style="{{c.b}}">{{c.s}}</span></button></sc-for></div>
+</div>
+<div style="position:absolute;left:240px;top:16px;width:960px;height:704px;overflow:hidden;mix-blend-mode:screen;color:#40ff5e;pointer-events:none">
+<svg ref="{{clip}}" aria-hidden="true" viewBox="240 16 1440 900" style="position:absolute;left:0;top:0;width:1440px;height:900px;overflow:visible"><g ref="{{conL}}"><path transform="translate(70 44)" d="M10 400C10 292 62 262 142 240C164 233 170 222 167 200C143 182 133 150 134 112C136 62 162 34 200 34C238 34 264 62 266 112C267 150 257 182 233 200C230 222 236 233 258 240C338 262 390 292 390 400" fill="none" stroke="#40ff5e" stroke-width="{{lineL.w}}" stroke-dasharray="{{lineL.dash}}" stroke-opacity="{{lineL.o}}" stroke-linecap="round"></path></g><g ref="{{conR}}"><path transform="translate(970 44)" d="M10 400C10 292 62 262 142 240C164 233 170 222 167 200C143 182 133 150 134 112C136 62 162 34 200 34C238 34 264 62 266 112C267 150 257 182 233 200C230 222 236 233 258 240C338 262 390 292 390 400" fill="none" stroke="#40ff5e" stroke-width="{{lineR.w}}" stroke-dasharray="{{lineR.dash}}" stroke-opacity="{{lineR.o}}" stroke-linecap="round"></path></g><sc-for list="{{marks}}" as="m" hint-placeholder-count="1"><g><path d="{{m.d}}" fill="none" stroke="#40ff5e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path><text x="{{m.x}}" y="{{m.y}}" fill="#40ff5e" font-size="28" font-weight="700" text-anchor="middle">{{m.t}}</text></g></sc-for></svg>
+<div aria-live="polite" style="position:absolute;left:0;top:0;width:480px;height:352px;transform:scale(2);transform-origin:0 0">
+<div ref="{{tagL}}" style="position:absolute;left:0;top:0;width:480px;height:352px;pointer-events:none"><sc-for list="{{hudL}}" as="g" hint-placeholder-count="1"><div style="{{g.pos}}"><div style="{{g.headPos}}"><span style="display:flex;align-items:center;gap:5px;font-size:16px;font-weight:700;line-height:22px;white-space:nowrap"><sc-if value="{{g.crown}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" viewBox="0 0 32 32" style="width:18px;height:18px"><path d="{{g.crownD}}" fill="currentColor"></path></svg></sc-if>{{g.name}}</span><span style="display:flex;align-items:baseline;gap:3px"><span style="font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:54px;line-height:52px">{{g.left}}</span><span style="font-size:16px">张</span></span></div><div style="{{g.cardsPos}}"><sc-for list="{{g.cards}}" as="c" hint-placeholder-count="2"><span style="display:flex;flex-direction:column;align-items:center;gap:4px"><span style="{{c.box}}"><span style="{{c.lv}}"></span><span style="{{c.num}}">{{c.t}}</span><svg aria-hidden="true" viewBox="0 0 32 32" style="{{c.ic}}"><path d="{{c.d}}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{c.f}}" fill="currentColor"></path></svg></span><span style="font-size:14px;line-height:18px;font-weight:700;white-space:nowrap">{{c.cap}}</span></span></sc-for></div><sc-if value="{{g.wide}}" hint-placeholder-val="{{ false }}"><div style="position:absolute;left:318px;width:156px;top:99px;font-size:16px;line-height:24px;white-space:nowrap">{{g.note}}</div></sc-if></div></sc-for></div>
+<div ref="{{tagR}}" style="position:absolute;left:0;top:0;width:480px;height:352px;pointer-events:none"><sc-for list="{{hudR}}" as="g" hint-placeholder-count="1"><div style="{{g.pos}}"><div style="{{g.headPos}}"><span style="display:flex;align-items:center;gap:5px;font-size:16px;font-weight:700;line-height:22px;white-space:nowrap"><sc-if value="{{g.crown}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" viewBox="0 0 32 32" style="width:18px;height:18px"><path d="{{g.crownD}}" fill="currentColor"></path></svg></sc-if>{{g.name}}</span><span style="display:flex;align-items:baseline;gap:3px"><span style="font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:54px;line-height:52px">{{g.left}}</span><span style="font-size:16px">张</span></span></div><div style="{{g.cardsPos}}"><sc-for list="{{g.cards}}" as="c" hint-placeholder-count="2"><span style="display:flex;flex-direction:column;align-items:center;gap:4px"><span style="{{c.box}}"><span style="{{c.lv}}"></span><span style="{{c.num}}">{{c.t}}</span><svg aria-hidden="true" viewBox="0 0 32 32" style="{{c.ic}}"><path d="{{c.d}}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{c.f}}" fill="currentColor"></path></svg></span><span style="font-size:14px;line-height:18px;font-weight:700;white-space:nowrap">{{c.cap}}</span></span></sc-for></div><sc-if value="{{g.wide}}" hint-placeholder-val="{{ false }}"><div style="position:absolute;left:318px;width:156px;top:99px;font-size:16px;line-height:24px;white-space:nowrap">{{g.note}}</div></sc-if></div></sc-for></div>
+<sc-if value="{{h.mid}}" hint-placeholder-val="{{ true }}"><div style="position:absolute;inset:0;box-sizing:border-box;padding:14px 16px 12px;display:flex;flex-direction:column;align-items:center;text-align:center"><sc-if value="{{h.hasTitle}}" hint-placeholder-val="{{ false }}"><span style="font-size:18px;font-weight:700;line-height:26px">{{h.title}}</span></sc-if><div style="flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px"><sc-if value="{{h.hasCards}}" hint-placeholder-val="{{ false }}"><div style="display:flex;justify-content:center;padding:4px 0 8px"><sc-for list="{{h.cards}}" as="c" hint-placeholder-count="3"><span style="{{c.box}}"><span style="{{c.lv}}"></span><span style="{{c.num}}">{{c.t}}</span><svg aria-hidden="true" viewBox="0 0 32 32" style="{{c.ic}}"><path d="{{c.d}}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{c.f}}" fill="currentColor"></path></svg></span></sc-for></div></sc-if><sc-if value="{{h.hasBig}}" hint-placeholder-val="{{ false }}"><div style="font-size:32px;font-weight:900;line-height:40px;text-wrap:balance">{{h.big}}</div></sc-if><sc-if value="{{h.hasPairs}}" hint-placeholder-val="{{ false }}"><div style="display:flex;justify-content:center;gap:28px"><sc-for list="{{h.pairs}}" as="q" hint-placeholder-count="2"><div style="display:flex;flex-direction:column;align-items:center;gap:8px"><div style="display:flex;min-height:80px;align-items:center"><sc-for list="{{q.cards}}" as="c" hint-placeholder-count="2"><span style="{{c.box}}"><span style="{{c.lv}}"></span><span style="{{c.num}}">{{c.t}}</span><svg aria-hidden="true" viewBox="0 0 32 32" style="{{c.ic}}"><path d="{{c.d}}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{c.f}}" fill="currentColor"></path></svg></span></sc-for></div><span style="{{q.style}}">{{q.t}}</span></div></sc-for></div></sc-if><sc-if value="{{h.hasLines}}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-direction:column;gap:2px"><sc-for list="{{h.lines}}" as="l" hint-placeholder-count="1"><span style="font-size:18px;line-height:26px">{{l.t}}</span></sc-for></div></sc-if><sc-if value="{{h.hasOptions}}" hint-placeholder-val="{{ false }}"><div style="display:flex;justify-content:center;gap:12px"><sc-for list="{{h.options}}" as="o" hint-placeholder-count="2"><span style="{{o.style}}">{{o.t}}</span></sc-for></div></sc-if></div><sc-if value="{{h.hasFoot}}" hint-placeholder-val="{{ false }}"><span style="font-size:15px;line-height:22px;color:rgba(64,255,94,0.85)">{{h.foot}}</span></sc-if></div></sc-if>
+<sc-if value="{{h.book}}" hint-placeholder-val="{{ false }}"><div style="position:absolute;inset:0;box-sizing:border-box;padding:12px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between"><div style="display:flex;align-items:baseline;gap:14px"><span style="font-size:24px;font-weight:900;line-height:32px">{{h.title}}</span><span style="font-size:18px;line-height:26px">{{h.sub}}</span></div><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px 8px"><sc-for list="{{h.grid}}" as="c" hint-placeholder-count="15"><span style="display:flex;flex-direction:column;align-items:center;gap:3px"><span style="{{c.box}}"><span style="{{c.lv}}"></span><span style="{{c.num}}">{{c.t}}</span><svg aria-hidden="true" viewBox="0 0 32 32" style="{{c.ic}}"><path d="{{c.d}}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{c.f}}" fill="currentColor"></path></svg></span><span style="{{c.ns}}">{{c.n}}</span></span></sc-for></div><span style="font-size:15px;line-height:22px;color:rgba(64,255,94,0.85)">{{h.foot}}</span></div></sc-if>
+<sc-if value="{{h.play}}" hint-placeholder-val="{{ false }}"><sc-if value="{{h.top}}" hint-placeholder-val="{{ false }}"><div style="position:absolute;left:128px;right:128px;top:10px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center"><span style="font-size:28px;font-weight:900;line-height:36px;white-space:nowrap">{{h.title}}</span><sc-if value="{{h.hasSub}}" hint-placeholder-val="{{ false }}"><span style="font-size:17px;font-weight:700;line-height:24px;text-wrap:balance">{{h.sub}}</span></sc-if><div style="display:flex;gap:14px;padding-top:4px"><sc-for list="{{h.keys}}" as="k" hint-placeholder-count="3"><span style="{{k.style}}"><svg aria-hidden="true" viewBox="0 0 32 32" style="width:22px;height:22px"><path d="{{k.d}}" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"></path><path d="{{k.f}}" fill="currentColor"></path></svg><span style="font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:24px;line-height:24px">{{k.n}}</span></span></sc-for></div></div></sc-if><sc-if value="{{h.full}}" hint-placeholder-val="{{ false }}"><div style="position:absolute;left:84px;bottom:6px;width:300px;height:146px"><div style="position:absolute;left:0;right:0;top:4px;display:flex;justify-content:center"><sc-for list="{{h.cards}}" as="c" hint-placeholder-count="2"><span style="{{c.box}}"><span style="{{c.lv}}"></span><span style="{{c.num}}">{{c.t}}</span><svg aria-hidden="true" viewBox="0 0 32 32" style="{{c.ic}}"><path d="{{c.d}}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{c.f}}" fill="currentColor"></path></svg></span></sc-for></div><svg aria-hidden="true" viewBox="0 0 320 66" style="position:absolute;left:0;bottom:0;width:300px;height:62px"><path d="M4 6Q160 30 316 6L292 50Q160 72 28 50Z" fill="#000" stroke="#40ff5e" stroke-width="2.5" stroke-linejoin="round"></path><path d="M9 14Q160 38 311 14" fill="none" stroke="#40ff5e" stroke-opacity="0.45" stroke-width="1.5"></path><path d="M22 18L38 52M42 21L30 50M298 18L282 52M278 21L290 50" stroke="#40ff5e" stroke-opacity="0.45" stroke-width="1.5"></path></svg><span style="position:absolute;left:0;right:0;bottom:9px;text-align:center;font-size:24px;font-weight:900;line-height:30px">{{h.say}}</span></div></sc-if><sc-if value="{{h.hasAlt}}" hint-placeholder-val="{{ false }}"><div style="position:absolute;right:4px;bottom:34px;width:88px;display:flex;flex-direction:column;align-items:center;gap:4px"><div style="display:flex"><sc-for list="{{h.alt}}" as="c" hint-placeholder-count="2"><span style="{{c.box}}"><span style="{{c.lv}}"></span><span style="{{c.num}}">{{c.t}}</span><svg aria-hidden="true" viewBox="0 0 32 32" style="{{c.ic}}"><path d="{{c.d}}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="{{c.f}}" fill="currentColor"></path></svg></span></sc-for></div></div><span style="position:absolute;right:4px;bottom:12px;width:88px;text-align:center;font-size:14px;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{h.altSay}}</span></sc-if><sc-if value="{{h.slimTray}}" hint-placeholder-val="{{ false }}"><div style="position:absolute;left:90px;right:90px;bottom:5px;display:flex;justify-content:center"><span style="border:2px solid rgba(64,255,94,0.7);border-radius:22px;background:#000;padding:3px 22px;font-size:20px;font-weight:700;line-height:28px;white-space:nowrap">{{h.slimSay}}</span></div></sc-if></sc-if>
+</div>
+</div>
+<div aria-hidden="true" style="position:absolute;left:240px;top:16px;width:960px;height:704px;box-sizing:border-box;border:1px solid rgba(247,240,230,0.16);border-radius:20px;pointer-events:none"></div>
+</main>
+<aside style="width:320px;height:900px;box-sizing:border-box;padding:24px;color:#f7f0e6;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;flex-direction:column;gap:6px"><h1 style="margin:0;font-size:24px;line-height:32px;font-weight:900">桌游高手</h1><p style="margin:0;font-size:14px;line-height:22px;color:#d9cdbf">细框里是眼镜能显示的范围，为了看清放大了。拖动左右两个人，推测会跟着走。</p></div>
+<section style="display:flex;flex-direction:column;gap:8px"><h2 style="margin:0;font-size:16px;line-height:24px;font-weight:700">转头</h2><div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:8px"><button onClick="{{lookL}}"  style="{{sL}}">左边</button><button onClick="{{lookF}}"  style="{{sF}}">正面</button><button onClick="{{lookR}}"  style="{{sR}}">右边</button></div></section>
+<section style="display:flex;flex-direction:column;gap:8px"><h2 style="margin:0;font-size:16px;line-height:24px;font-weight:700">眼镜腿手势</h2><div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px"><button onClick="{{back}}"  style="height:44px;border:1px solid #f0e6d8;border-radius:8px;background:transparent;color:#f7f0e6;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">后滑</button><button onClick="{{fwd}}"  style="height:44px;border:1px solid #f0e6d8;border-radius:8px;background:transparent;color:#f7f0e6;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">前滑</button><button onClick="{{tap}}"  style="height:44px;border:1px solid #f0e6d8;border-radius:8px;background:transparent;color:#f7f0e6;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">单击</button><button onClick="{{dbl}}"  style="height:44px;border:1px solid #f0e6d8;border-radius:8px;background:transparent;color:#f7f0e6;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">双击</button></div></section>
+<section style="display:flex;flex-direction:column;gap:8px"><h2 style="margin:0;font-size:16px;line-height:24px;font-weight:700">你在桌上的动作</h2><button onClick="{{follow}}" disabled="{{notMine}}" style="{{primaryStyle}}">照建议出</button><div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px"><button onClick="{{playSel}}" disabled="{{notMine}}" style="{{actStyle}}">打出选中的牌</button><button onClick="{{pass}}" disabled="{{notMine}}" style="{{actStyle}}">不出</button></div><p style="margin:0;min-height:22px;font-size:14px;line-height:22px;color:#d9cdbf">{{msg}}</p></section>
+<section style="display:flex;flex-direction:column;gap:8px"><h2 style="margin:0;font-size:16px;line-height:24px;font-weight:700">开口问</h2><div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px"><sc-for list="{{asks}}" as="q" hint-placeholder-count="4"><button onClick="{{q.go}}" disabled="{{noTable}}" style="{{askStyle}}">{{q.t}}</button></sc-for></div></section>
+<section style="margin-top:auto;border-top:1px solid #6b594e;padding-top:14px;display:flex;flex-direction:column;gap:4px"><h2 style="margin:0;font-size:16px;line-height:24px;font-weight:700">这一屏做到哪了</h2><p style="margin:0;font-size:14px;line-height:22px;color:#e8ddd0">{{status}}</p></section>
+</aside>
+</div></template>
+<script src="runtime.js"></script>
+<script>
+
+var E=(()=>{var _=Object.defineProperty;var fe=Object.getOwnPropertyDescriptor;var ce=Object.getOwnPropertyNames;var ue=Object.prototype.hasOwnProperty;var pe=(e,t)=>{for(var n in t)_(e,n,{get:t[n],enumerable:!0})},he=(e,t,n,s)=>{if(t&&typeof t=="object"||typeof t=="function")for(let l of ce(t))!ue.call(e,l)&&l!==n&&_(e,l,{get:()=>t[l],enumerable:!(s=fe(t,l))||s.enumerable});return e};var ge=e=>he(_({},"__esModule",{value:!0}),e);var Te={};pe(Te,{FULL:()=>j,RANKS:()=>K,add:()=>Y,advise:()=>ie,beats:()=>z,call:()=>ae,classify:()=>M,count:()=>v,deal:()=>Z,factsOf:()=>G,greedy:()=>U,handOf:()=>E,has:()=>C,hidden:()=>q,leftOf:()=>Q,list:()=>L,minus:()=>y,openTable:()=>se,rng:()=>T,same:()=>H,shuffle:()=>J,steps:()=>R,total:()=>O,turnOf:()=>D,viewOf:()=>W,zoneOf:()=>P});var K=["3","4","5","6","7","8","9","10","J","Q","K","A","2","小王","大王"],j=[4,4,4,4,4,4,4,4,4,4,4,4,4,1,1],de=()=>new Array(15).fill(0),v=e=>{let t=de();for(let n of e)t[n]++;return t},O=e=>e.reduce((t,n)=>t+n,0),y=(e,t)=>{let n=e.slice();for(let s of t)n[s]--;return n},L=e=>e.flatMap((t,n)=>new Array(t).fill(n)),C=(e,t)=>y(e,t).every(n=>n>=0),V=e=>e.length?e.slice().sort((t,n)=>t-n).map(t=>K[t]).join(" "):"不出";function T(e){let t=e>>>0;return()=>{t=t+1831565813>>>0;let n=Math.imul(t^t>>>15,1|t);return n=n+Math.imul(n^n>>>7,61|n)^n,((n^n>>>14)>>>0)/4294967296}}function J(e,t){let n=e.slice();for(let s=n.length-1;s>0;s--){let l=Math.floor(t()*(s+1));[n[s],n[l]]=[n[l],n[s]]}return n}var B=e=>e.every((t,n)=>t<=11&&(!n||t===e[n-1]+1));function M(e){let t=e.length,n=v(e),s=n.flatMap((r,a)=>r?[a]:[]);if(!t||n.some((r,a)=>r>j[a]))return null;let l=(r,a,p=1)=>({type:r,main:a,len:p,cards:e.slice().sort((f,o)=>f-o)});if(t===1)return l("single",s[0]);if(t===2)return s.length===1?l("pair",s[0]):n[13]&&n[14]?l("rocket",14):null;if(t===4&&s.length===1)return l("bomb",s[0]);if(t>=5&&s.length===t&&B(s))return l("straight",s[0],t);if(t>=6&&s.every(r=>n[r]===2)&&B(s))return l("pairs",s[0],s.length);for(let[r,a]of[[0,"triple"],[1,"triple1"],[2,"triple2"]]){if(t%(3+r))continue;let p=t/(3+r);for(let f=14;f>=0;f--){let o=Array.from({length:p},(i,g)=>f+g);if(o.some(i=>!(n[i]>=3))||p>1&&!B(o))continue;let d=n.slice();for(let i of o)d[i]-=3;if(!(r===2&&d.some(i=>i%2)))return l(a,f,p)}}let u=n.indexOf(4);if(u>=0&&t===6)return l("four2",u);if(u>=0&&t===8){let r=n.lastIndexOf(4),a=n.slice();if(a[r]-=4,a.every(p=>p%2===0))return l("four22",r)}return null}function z(e,t){return e?t?t.type==="rocket"?!1:e.type==="rocket"||e.type==="bomb"&&t.type!=="bomb"?!0:e.type===t.type&&e.len===t.len&&e.main>t.main:!0:!1}function X(e,t=null){let n=[],s=(o,d)=>new Array(d).fill(o),l=o=>!t||t.type===o,u=(o,d)=>o-d,r=(o,d,i,g)=>{let c={type:o,main:d,len:i,cards:g};z(c,t)&&n.push(c)},a=l("triple"),p=l("triple1"),f=l("triple2");for(let o=0;o<15;o++){let d=e[o];if(d){if(l("single")&&r("single",o,1,[o]),d>=2&&l("pair")&&r("pair",o,1,[o,o]),d>=3&&(a&&r("triple",o,1,[o,o,o]),p||f))for(let i=0;i<15;i++)i!==o&&(p&&e[i]>=1&&r("triple1",o,1,i<o?[i,o,o,o]:[o,o,o,i]),f&&e[i]>=2&&r("triple2",o,1,i<o?[i,i,o,o,o]:[o,o,o,i,i]));if(d===4){if(r("bomb",o,1,[o,o,o,o]),l("four2")){let i=e.flatMap((g,c)=>c!==o?s(c,g):[]).slice(0,2);i.length===2&&r("four2",o,1,[...s(o,4),...i].sort(u))}if(l("four22")){let i=e.flatMap((g,c)=>c!==o&&g>=2?[c]:[]).slice(0,2);i.length===2&&r("four22",o,1,[...s(o,4),...i.flatMap(g=>[g,g])].sort(u))}}}}e[13]&&e[14]&&r("rocket",14,1,[13,14]);for(let[o,d,i]of[[1,5,"straight"],[2,3,"pairs"],[3,2,"triple"]])if(!(o<3?!l(i):!(a||p||f)))for(let g=0;g<=11;g++)for(let c=g;c<=11&&e[c]>=o;c++){let x=c-g+1;if(x<d||t&&t.len!==x&&o<3)continue;let h=[];for(let m=g;m<=c;m++)for(let b=0;b<o;b++)h.push(m);if((o<3||a)&&r(i,g,x,h),o===3){let m=y(e,h),b=k=>{let S=M(k);S&&z(S,t)&&n.push(S)},A=m.flatMap((k,S)=>S>=g&&S<=c?[]:s(S,k)).slice(0,x);A.length===x&&b([...h,...A]);let $=m.flatMap((k,S)=>k>=2?[S]:[]).slice(0,x);$.length===x&&b([...h,...$.flatMap(k=>[k,k])])}}return n}function Z(e){let t=J(L(j),T(e));return[v(t.slice(0,20)),v(t.slice(20,37)),v(t.slice(37))]}function N(e,t){let n=j.map((s,l)=>s-e[l]);for(let s of t)n=y(n,s.cards);return n}function ee(e){return{bombs:["3","4","5","6","7","8","9","10","J","Q","K","A","2"].filter((n,s)=>e[s]===4),rocket:!!(e[13]&&e[14]),big:{大王:e[14],小王:e[13],2:e[12],A:e[11]},total:O(e)}}var me=e=>{let t=new Map;return(n,s)=>{let l=t.get(n);return l===void 0&&(t.size>=e&&(t=new Map),t.set(n,l=s())),l}},te=e=>{let t=new Map,n=0;return(s,l,u)=>{let r=t.get(l);r||t.set(l,r=new Map);let a=r.get(s);return a===void 0&&(a=u(),++n>e&&(t=new Map,n=1,t.set(l,r=new Map)),r.set(s,a)),a}},ye=me(6e4),we=te(6e4),xe=te(2e4),F=e=>{let t=0;for(let n=0;n<15;n++)t=t*5+e[n];return t},R=e=>ye(F(e),()=>ke(e)),be=["single","pair","triple","triple1","triple2","straight","pairs","bomb","rocket","four2","four22"],ne=e=>e?1+be.indexOf(e.type)+11*(e.main+15*e.len):0,I=(e,t)=>xe(F(e),ne(t),()=>X(e,t));function ke(e){let t=e.slice(),n=0,s=0;t[13]&&t[14]&&(t[13]=t[14]=0,n++);for(let r=0;r<13;r++)t[r]===4&&(t[r]=0,n++);for(let[r,a]of[[3,2],[1,5],[2,3]])for(let p=0;p<=11;p++){let f=p;for(;f<=11&&(r===1?t[f]===1||t[f]===2:t[f]>=r&&t[f]<4);)f++;if(f-p>=a&&(r!==1||t.slice(p,f).filter(o=>o===1).length>=4)){for(let o=p;o<f;o++)t[o]-=r;n++,r===3&&(s+=f-p),p=f}}let l=0,u=0;for(let r of t)r===3?(s++,n++):r===2?u++:r===1&&l++;return n+Math.max(0,l+u-s)}var oe=e=>e.type==="rocket"?40:e.type==="bomb"?30:e.main;function U(e){let{hand:t,prev:n,prevSeat:s,seat:l,left:u}=e,r=l===0?Math.min(u[1],u[2])<=2:u[0]<=2,a=l!==0&&s>0,p=a&&n&&(u[s]<=5||n.main>=8);return we(F(t)*8+(r?4:0)+(a?2:0)+(p?1:0),ne(n),()=>Me(e))}function Me(e){let{hand:t,prev:n,prevSeat:s,seat:l,left:u}=e,r=I(t,n),a=r.find(c=>c.cards.length===O(t));if(a)return a.cards;if(!r.length)return[];let p=l===0?[1,2]:[0],f=Math.min(...p.map(c=>u[c]))<=2,o=R(t),d=r.map(c=>({m:c,s:R(y(t,c.cards))+oe(c)*.06-(n?0:c.cards.length*.12)-(f&&!n&&c.cards.length>2?.5:0)+(f&&!n&&c.type==="single"?1-c.main*.12:0)})).sort((c,x)=>c.s-x.s);if(!n)return d[0].m.cards;if(l!==0&&s!==0&&(u[s]<=5||n.main>=8))return[];let i=d.filter(c=>c.m.type!=="bomb"&&c.m.type!=="rocket");if(i.length&&(f||R(y(t,i[0].m.cards))<=o))return f?i[i.length-1].m.cards:i[0].m.cards;let g=d.find(c=>c.m.type==="bomb"||c.m.type==="rocket");return g&&p.includes(s)&&(f||o<=3)?g.m.cards:[]}function ve(e,t,n,s){e=e.slice();for(let l=0;l<200;l++){let u=s===t?null:n,r=U({seat:t,hand:e[t],prev:u,prevSeat:u?s:-1,left:e.map(O)});if(r.length&&(e[t]=y(e[t],r),n=M(r),s=t,!O(e[t])))return t;t=(t+1)%3}return-1}var Oe=(e,t)=>e===0?t===0:t===1||t===2;function $e(e,t,n){let{seat:s,left:l,hand:u}=t,r=(s+1)%3,a=(s+2)%3,p=J(e,n),f=[];f[s]=u,f[r]=new Array(15).fill(0),f[a]=new Array(15).fill(0);for(let o=0;o<p.length;o++)f[o<l[r]?r:a][p[o]]++;return f}function Se(e,t){let{hand:n,prev:s}=e,l=r=>r.join(),u=I(n,s).map(r=>({c:r.cards,s:R(y(n,r.cards))+oe(r)*.05-r.cards.length*.1})).sort((r,a)=>r.s-a.s).slice(0,t).map(r=>r.c);return[...new Map([U(e),...s?[[]]:[],...u].map(r=>[l(r),r])).values()]}function*Ae(e,t,{samples:n=400,width:s=16}={}){let{hand:l,prev:u,prevSeat:r,seat:a,log:p}=e,f=I(l,u).find(h=>h.cards.length===O(l));if(f)return[{cards:f.cards,rate:1,n:0}];let o=Se(e,s).map(h=>({cards:h,won:0,n:0}));if(o.length===1)return[{cards:o[0].cards,rate:null,n:0}];let d=L(N(l,p)),i=o,g=Math.ceil(Math.log2(o.length)),c=n/g;for(let h=0;h<g;h++){let m=Math.round(c*Math.min(4,i.length/o.length));for(let b=0;b<m;b++){let A=$e(d,e,t);for(let $ of o){let k=A.slice();k[a]=y(l,$.cards),$.n++,Oe(a,ve(k,(a+1)%3,$.cards.length?M($.cards):u,$.cards.length?a:r))&&$.won++}yield}o=o.slice().sort((b,A)=>A.won/A.n-b.won/b.n).slice(0,Math.max(2,Math.ceil(o.length/2)))}let x=i.filter(h=>!o.includes(h)).sort((h,m)=>m.won/m.n-h.won/h.n);return[...o.sort((h,m)=>m.won/m.n-h.won/h.n),...x].map(h=>({cards:h.cards,rate:h.won/h.n,n:h.n}))}function re(e,t,n){let s=Ae(e,t,n);for(;;){let l=s.next();if(l.done)return l.value}}var se=({me:e,hand:t})=>({me:e,start:t.slice(),log:[]}),D=e=>e.log.length%3,P=(e,t)=>["me","right","left"][(t-e.me+3)%3],je=e=>e.reduce((t,n)=>{for(let s of n.cards)t[s]++;return t},new Array(15).fill(0)),E=e=>{let t=je(e.log.filter(n=>n.seat===e.me));return e.start.map((n,s)=>n-t[s])},Q=e=>[20,17,17].map((t,n)=>t-e.log.reduce((s,l)=>s+(l.seat===n?l.cards.length:0),0));function ze(e){for(let t=e.log.length-1;t>=Math.max(0,e.log.length-2);t--)if(e.log[t].cards.length)return{prev:M(e.log[t].cards),prevSeat:e.log[t].seat};return{prev:null,prevSeat:-1}}var W=e=>({seat:e.me,hand:E(e),...ze(e),log:e.log.slice(),left:Q(e)}),q=e=>N(e.start,e.log.filter(t=>t.seat!==e.me)),G=e=>({...ee(q(e)),left:Q(e)}),Y=(e,t,n=!1)=>({...e,log:[...e.log,{seat:D(e),cards:t.slice().sort((s,l)=>s-l),...n?{sure:n}:{}}]}),H=(e,t)=>e.length===t.length&&v(e).join()===v(t).join();var Ke=(e,t)=>T(F(t.hand)%2147483647+e.log.length*7919),Re=e=>({cards:e[0].cards,rate:e[0].rate,second:e[1]||null});function ie(e,t){let n=W(e);return Re(re(n,Ke(e,n),t))}var w=e=>K[e],le={single:e=>e.main>12?w(e.main):`一张${w(e.main)}`,pair:e=>`一对${w(e.main)}`,bomb:e=>`${w(e.main)}炸弹`,rocket:()=>"王炸",straight:e=>`${w(e.main)}到${w(e.main+e.len-1)}顺子`,pairs:e=>`${w(e.main)}到${w(e.main+e.len-1)}连对`},Le=e=>e.len>1?`${w(e.main)}到${w(e.main+e.len-1)}飞机`:`三张${w(e.main)}`;function ae(e){if(!e.length)return"不出";let t=M(e);if(le[t.type])return le[t.type](t);let n=t.type.startsWith("four")?[t.main]:Array.from({length:t.len},(u,r)=>t.main+r),s=t.type.startsWith("four")?4:3,l=e.slice();for(let u of n)for(let r=0;r<s;r++)l.splice(l.indexOf(u),1);return(s===4?`四张${w(t.main)}`:Le(t))+(l.length?`带${V(l)}`:"")}return ge(Te);})();
+
+// 15 种牌的图标，画在 32×32 里。d 描线，f 填实。图形自己就带点数：三叶、四翼、五角、六面、北斗七星、八字环、九宫、十点塔
+const circ = (x, y, r) => `M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0`;
+const pt = (a, r) => `${(16 + r * Math.sin(a * Math.PI / 180)).toFixed(1)} ${(16 - r * Math.cos(a * Math.PI / 180)).toFixed(1)}`;
+const ICON = [
+  { d: circ(16, 9.5, 5.4) + circ(9.6, 18.6, 5.4) + circ(22.4, 18.6, 5.4) + 'M16 16.5C16.4 22 15.2 26 12.5 29.5', f: '' },
+  { d: '', f: [0, 90, 180, 270].map((a) => `M16 16L${pt(a, 13.5)}L${pt(a + 45, 12)}Z`).join('') },
+  { d: '', f: 'M' + [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => pt(i * 36, i % 2 ? 5.8 : 14)).join('L') + 'Z' },
+  { d: 'M' + [0, 60, 120, 180, 240, 300].map((a) => pt(a, 13)).join('L') + `ZM16 16L${pt(60, 13)}M16 16L${pt(180, 13)}M16 16L${pt(300, 13)}`, f: `M16 16L${pt(300, 13)}L${pt(0, 13)}L${pt(60, 13)}Z` },
+  { d: 'M3.5 7.5L10 8.5L14.5 13L19 17L19.5 25L27.5 26.5L28.5 17.5L19 17', f: [[3.5, 7.5], [10, 8.5], [14.5, 13], [19, 17], [19.5, 25], [27.5, 26.5], [28.5, 17.5]].map(([x, y]) => circ(x, y, 2.5)).join('') },
+  { d: 'M16 16C20 8.5 29 8.5 29 16S20 23.5 16 16S3 8.5 3 16S12 23.5 16 16Z', f: circ(9.2, 16, 1.9) + circ(22.8, 16, 1.9) },
+  { d: '', f: [6.5, 16, 25.5].flatMap((y) => [6.5, 16, 25.5].map((x) => `M${x} ${y - 4.4}L${x + 4.4} ${y}L${x} ${y + 4.4}L${x - 4.4} ${y}Z`)).join('') },
+  { d: '', f: [[16, 5], [12, 12], [20, 12], [8, 19], [16, 19], [24, 19], [4, 26], [12, 26], [20, 26], [28, 26]].map(([x, y]) => circ(x, y, 2.9)).join('') },
+  { d: 'M8.5 20.5H23.5M16 21V27', f: 'M16 2L19.6 7.5V19H12.4V7.5Z' + circ(16, 28.2, 2.2) },
+  { d: 'M16 19V30M16 28.5C11.5 28.5 9 26.5 8 23.5M16 28.5C20.5 28.5 23 26.5 24 23.5', f: 'M16 20.5C8 20.5 6 12.5 7.5 5.5L12.6 10L16 2.5L19.4 10L24.5 5.5C26 12.5 24 20.5 16 20.5Z' },
+  { d: 'M5.5 28H26.5', f: 'M6 24L3.5 9L10.8 14.5L16 4.5L21.2 14.5L28.5 9L26 24Z' },
+  { d: '', f: 'M16 2.5C18 8.5 28.5 12.5 28.5 19.8A6.3 6.3 0 0 1 17.8 23.6L19.6 29.5H12.4L14.2 23.6A6.3 6.3 0 0 1 3.5 19.8C3.5 12.5 14 8.5 16 2.5Z' },
+  { d: 'M4 4L22.5 22.5M28 4L9.5 22.5M18.5 26.5L26.5 18.5M5.5 18.5L13.5 26.5M23.5 23.5L28 28M8.5 23.5L4 28', f: '' },
+  { d: '', f: 'M20.5 3A13.2 13.2 0 1 0 29 20.5A11 11 0 0 1 20.5 3ZM24.5 6L25.7 9.3L29 10.5L25.7 11.7L24.5 15L23.3 11.7L20 10.5L23.3 9.3Z' },
+  { d: circ(16, 16, 9.2), f: circ(16, 16, 5.6) + [0, 45, 90, 135, 180, 225, 270, 315].map((a) => `M${pt(a, 15.5)}L${pt(a + 11, 10.6)}L${pt(a - 11, 10.6)}Z`).join('') },
+];
+const ICON_NAME = ['三叶', '四翼', '五角', '六面', '北斗', '八环', '九宫', '十点', '剑', '花', '冠', '桃', '双刃', '月', '日'];
+const NUM = "font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;";
+const RK = (r) => E.RANKS[r];
+// 实心＝现在就出；线框＝已经看到；虚线＝推测，灌得越满越可能
+function card(r, { w = 52, mode = 'line', level = 0, ml = 0, rot = 0, dy = 0, dim = false, cap = '' } = {}) {
+  const h = Math.round(w * 1.42), solid = mode === 'solid', un = r === -1, ic = Math.round(w * 0.64), ns = Math.round(w * (r > 12 ? 0.33 : 0.46));
+  return { t: un ? '?' : RK(r), d: un ? '' : ICON[r].d, f: un ? '' : ICON[r].f, cap, hasCap: !!cap,
+    box: `position:relative;box-sizing:border-box;flex:none;display:block;overflow:hidden;width:${w}px;height:${h}px;margin-left:${ml}px;border-radius:${Math.round(w * 0.13)}px;transform:translateY(${dy}px) rotate(${rot}deg);` + (solid ? 'background:#40ff5e;color:#000;border:1.5px solid #000;' : `background:#000;color:${dim ? 'rgba(64,255,94,0.5)' : '#40ff5e'};border:1.5px ${mode === 'guess' ? 'dashed' : 'solid'} ${dim ? 'rgba(64,255,94,0.4)' : 'rgba(64,255,94,0.9)'};`),
+    lv: `position:absolute;left:0;right:0;bottom:0;height:${Math.round(level * 100)}%;background:rgba(64,255,94,0.34)`,
+    num: `position:absolute;left:${Math.round(w * 0.1)}px;top:${Math.round(w * 0.04)}px;${NUM}font-size:${ns}px;line-height:${Math.round(w * 0.5)}px`,
+    ic: `position:absolute;right:${Math.round(w * 0.1)}px;bottom:${Math.round(w * 0.1)}px;width:${ic}px;height:${ic}px` };
+}
+// 一排牌：放得下就排开，放不下就叠起来；篮子里的牌微微张开
+function row(cards, o = {}) {
+  const { w = 52, max = 300, gap = 6, fan = 0 } = o, n = cards.length, step = n > 1 ? Math.min(w + gap, (max - w) / (n - 1)) : 0, mid = (n - 1) / 2;
+  return cards.map((r, i) => card(r, { ...o, w, ml: i ? Math.round((step - w) * 10) / 10 : 0, rot: fan * (i - mid) / Math.max(1, mid), dy: fan ? Math.abs(i - mid) / Math.max(1, mid) * fan * 0.7 : 0 }));
+}
+
+// 推测对手手里有什么。只用看得见的东西：没露面的牌、每家剩几张、谁在什么时候没要
+// 抽 240 种可能的发牌；如果某家当时明明压得住却没要，这种可能就打折
+function guessHands(t, samples = 240, off = 0.45) {
+  const pool = E.list(E.hidden(t)), left = E.leftOf(t), A = (t.me + 1) % 3, B = (t.me + 2) % 3, rand = E.rng(1000 + t.log.length * 31 + pool.length), out = {};
+  const passes = []; let last = null;
+  t.log.forEach((x, i) => { if (x.cards.length) last = { i, seat: x.seat, m: E.classify(x.cards) }; else if (last && x.seat !== t.me && (last.seat === 0) !== (x.seat === 0) && ['single', 'pair'].includes(last.m.type)) passes.push({ seat: x.seat, main: last.m.main, k: last.m.type === 'pair' ? 2 : 1, later: t.log.slice(i + 1).filter((y) => y.seat === x.seat).flatMap((y) => y.cards) }); });
+  for (const s of [A, B]) out[s] = { any: new Array(15).fill(0), four: new Array(15).fill(0) };
+  let sum = 0;
+  for (let n = 0; n < samples; n++) {
+    const d = E.shuffle(pool, rand), h = { [A]: E.count(d.slice(0, left[A])), [B]: E.count(d.slice(left[A])) }; let w = 1;
+    for (const p of passes) { const c = h[p.seat].slice(); for (const r of p.later) c[r]++; if (c.some((x, r) => r > p.main && x >= p.k)) w *= off; }
+    sum += w; for (const s of [A, B]) for (let r = 0; r < 15; r++) { if (h[s][r]) out[s].any[r] += w; if (h[s][r] === 4) out[s].four[r] += w; }
+  }
+  for (const s of [A, B]) for (const k of ['any', 'four']) out[s][k] = out[s][k].map((x) => x / sum);
+  return out;
+}
+const ODDS = (p) => (p >= 0.995 ? '有' : p <= 0.005 ? '没有' : p < 0.1 ? '不到1成' : `约${Math.min(9, Math.round(p * 10))}成`);
+
+const BASE = { mid: false, play: false, book: false, tags: [], cards: [], options: [], lines: [], title: '', big: '', sub: '', foot: '' };
+const pill = (on) => `display:flex;align-items:center;gap:6px;box-sizing:border-box;min-height:44px;padding:6px 18px;border-radius:22px;font-size:20px;font-weight:700;line-height:28px;white-space:nowrap;` + (on ? 'background:#40ff5e;color:#000;border:2px solid #40ff5e' : 'background:#000;color:#40ff5e;border:2px solid rgba(64,255,94,0.6)');
+const opts = (a, p) => a.map((o, i) => { const x = typeof o === 'string' ? { t: o } : o, on = i === p; return { t: x.t, style: pill(on) }; });
+// 居中的一屏：一句大字，一排牌，一组选项
+const mid = (o) => ({ ...BASE, mid: true, ...o, options: opts(o.options || [], o.pick || 0), lines: (o.lines || []).map((t) => ({ t })), hasTitle: !!o.title, hasBig: !!o.big, hasCards: !!(o.cards || []).length, hasOptions: !!(o.options || []).length, hasLines: !!(o.lines || []).length, hasFoot: !!o.foot, hasPairs: !!(o.pairs || []).length, pairs: o.pairs || [] });
+const pairOf = (list, p) => list.map((c, i) => ({ cards: row(c.cards, { w: c.cards.length > 5 ? 40 : 56, max: 180, mode: i === p ? 'solid' : 'line', dim: i !== p }), t: c.t, style: `font-size:18px;font-weight:700;line-height:26px;color:${i === p ? '#40ff5e' : 'rgba(64,255,94,0.7)'}` }));
+const PICK = '前后滑 选择　　单击 确认';
+// 对手身上的推测。wide：正看着他，展开；否则只露两张最要紧的
+function tag(o) {
+  const wide = o.wide, big = [14, 13, 12, 11, 10, 9, 8, 7, 6].filter((r) => o.rem[r] > 0).slice(0, wide ? 6 : 2);
+  const four = o.g.four.map((p, r) => ({ p, r })).filter((x) => x.p >= 0.05).sort((a, b) => b.p - a.p)[0], R = o.side === 'right';
+  return { ...o, wide, slim: !wide, crown: o.lord, crownD: ICON[10].f,
+    cards: big.map((r) => card(r, { w: wide ? 54 : 44, mode: 'guess', level: o.g.any[r], cap: ODDS(o.g.any[r]) })), none: !big.length,
+    note: four ? `${E.RANKS[four.r]} 炸弹${ODDS(four.p)}` : '炸弹可能很小',
+    pos: wide ? 'position:absolute;left:0;top:0;width:480px;height:290px' : `position:absolute;left:${R ? 356 : 8}px;top:0;width:116px;height:260px`,
+    headPos: wide ? 'position:absolute;left:318px;top:22px;display:flex;flex-direction:column;align-items:flex-start' : `position:absolute;${R ? 'left:0;align-items:flex-start' : 'right:0;align-items:flex-end'};top:22px;display:flex;flex-direction:column`,
+    cardsPos: wide ? 'position:absolute;left:0;right:0;top:130px;display:flex;justify-content:center;gap:10px' : `position:absolute;${R ? 'right:0' : 'left:0'};top:140px;display:flex;gap:8px` };
+}
+const SCREENS = {
+  start: (p) => mid({ title: '桌游高手', cards: row([13, 12, 14], { w: 60, fan: 9, gap: 4 }), big: '同桌都知道你在用吗？', options: ['都知道，开始', '先不用'], pick: p, foot: '只用于练习、教学和大家都同意的娱乐局' }),
+  off: () => mid({ title: '桌游高手', big: '没有开始', lines: ['摄像头没打开'], foot: '单击 重新来' }),
+  fan: () => mid({ title: '认手牌', cards: row(new Array(7).fill(-1), { w: 46, max: 260, fan: 14, mode: 'guess' }), big: '把手牌展开成扇形', lines: ['每张都露出左上角的数字'], foot: '单击 看一眼' }),
+  short: (tiles, at) => mid({ title: '认手牌', big: '少 1 张，再展开一点', cards: row(tiles, { w: 50, max: 440, fan: 8 }).map((c, i) => (i === at ? { ...card(-1, { w: 50, mode: 'guess' }), box: card(-1, { w: 50, mode: 'guess' }).box.replace('margin-left:0px', c.box.match(/margin-left:[^;]+/)[0]).replace(/transform:[^;]+/, c.box.match(/transform:[^;]+/)[0]) } : c)), lines: ['认到 16 张，应有 17 张'], foot: '单击 重看' }),
+  hand: (tiles) => mid({ title: '认手牌', big: '17 张齐了，对吗？', cards: row(tiles, { w: 50, max: 440, fan: 8 }), foot: '单击 对　　后滑 重看' }),
+  role: (p, h) => mid({ title: '叫地主', big: '最后谁是地主？', cards: row([12, 13, 14].flatMap((r) => new Array(h[r]).fill(r)), { w: 44, max: 260 }), options: ['左边', '我', '右边'], pick: p, lines: [`你的大牌在上面，这手大约 ${E.steps(h)} 手出完`], foot: PICK }),
+  doubt: (who, list, p) => mid({ title: `没看清${who}的牌`, big: '是哪一个？', pairs: pairOf(list, p), foot: PICK }),
+  differ: (cards, say, p) => mid({ title: '和建议不同', big: `你出的是${say}？`, cards: row(cards, { w: 56, max: 320 }), options: ['对，记下', '不是，拿回来'], pick: p, foot: PICK }),
+  fix: (list, p) => mid({ title: '改账', big: '哪一手记错了？', pairs: pairOf(list, p), foot: '前后滑 选择　　单击 重看　　双击 返回' }),
+  same: (t) => mid({ title: '改账', big: '重看过，没有变化', lines: [t], foot: '双击 返回' }),
+  ask: (q, a) => mid({ title: `你问：${q}`, cards: a.cards || [], big: a.big, lines: a.lines || [], foot: '双击 返回' }),
+  end: (o) => mid({ title: o.tag, cards: row(o.win ? [10, 14, 10] : [13], { w: 60, fan: o.win ? 9 : 0, gap: 4, mode: o.win ? 'solid' : 'line' }), big: o.big, lines: o.lines, foot: '单击 再来一局' }),
+  book: (rem) => ({ ...BASE, book: true, title: '还没露面的牌', sub: `共 ${E.total(rem)} 张`, foot: '左右两家合计　　双击 返回',
+    grid: rem.map((n, r) => ({ ...card(r, { w: 48, level: r > 12 ? n : n / 4, dim: !n }), n: `${n} 张`, ns: `font-size:14px;line-height:20px;font-weight:700;color:${n ? '#40ff5e' : 'rgba(64,255,94,0.6)'}` })) }),
+  // 打牌时的一屏：两边是人，中间一句话，下面是建议篮
+  play: (o) => { const n = (o.cards || []).length, full = o.mine && !o.side; return { ...BASE, play: true, top: !o.side, title: o.title, sub: o.sub || '', hasSub: !!o.sub, tags: o.tags || [],
+    keys: [12, 13, 14].map((r) => ({ f: ICON[r].f, d: ICON[r].d, n: String(o.rem[r]), style: `display:flex;align-items:center;gap:5px;color:${o.rem[r] ? '#40ff5e' : 'rgba(64,255,94,0.5)'}` })),
+    full, basket: full && n > 0, passing: full && !n, slimTray: !full, cards: full ? row(o.cards, { w: n > 9 ? 50 : 58, max: 244, mode: 'solid', fan: n > 1 ? 7 : 0 }) : [],
+    say: o.say || '', slimSay: o.mine ? `该你了：${o.say}` : o.wait || '', alt: full && o.alt ? row(o.alt, { w: 34, max: 84, gap: 3 }) : [], hasAlt: !!(full && o.alt), altSay: o.altSay || '' }; },
+};
+
+const SIDE = { left: '左边', right: '右边', me: '你' };
+const CONFUSE = { 0: 2, 2: 0, 3: 6, 6: 3, 5: 9, 9: 5 };
+const ASKS = ['大王出了没？', '还有几张 2？', '外面有炸弹吗？', '该我出什么？'];
+const SUIT = ['♠', '♥', '♣', '♦'];
+const btn = (off, dark) => 'min-height:44px;padding:0 6px;border-radius:8px;font-family:inherit;font-size:16px;font-weight:500;' + (off ? 'border:1px solid #6b594e;background:transparent;color:#b3a294;cursor:default' : 'border:1px solid #f0e6d8;cursor:pointer;' + (dark ? 'background:#f7f0e6;color:#1b1412' : 'background:transparent;color:#f7f0e6'));
+const lookBtn = (on) => btn(false, on);
+const paper = (c, o) => ({ t: c.r === 13 || c.r === 14 ? E.RANKS[c.r] : E.RANKS[c.r], s: c.r > 12 ? '★' : SUIT[c.s],
+  box: `position:relative;box-sizing:border-box;flex:none;display:block;padding:0;width:${o.w}px;height:${o.h}px;margin-left:${o.ml || 0}px;margin-top:${o.mt || 0}px;border:1px solid #a89c8c;border-radius:8px;background:#efe8dc;color:${c.r === 14 || (c.r < 13 && c.s % 2) ? '#a8261f' : '#1e1a18'};font-family:inherit;text-align:left;cursor:${o.cur || 'default'}`,
+  a: `position:absolute;left:${o.w * 0.09}px;top:4px;font-weight:700;font-size:${c.r > 12 ? o.fs * 0.55 : o.fs}px;line-height:${o.fs * 1.15}px`, b: `position:absolute;left:${o.w * 0.09}px;top:${o.fs * 1.15 + 3}px;font-size:${o.fs * 0.8}px;line-height:${o.fs}px` });
+const pile = (cards, max) => { const n = cards.length, step = n > 1 ? Math.min(44, (max - 66) / (n - 1)) : 0; return cards.map((c, i) => paper(c, { w: 66, h: 94, ml: i ? step - 66 : 0, fs: 26 })); };
+const pileW = (n, max) => (n ? 66 + (n - 1) * (n > 1 ? Math.min(44, (max - 66) / (n - 1)) : 0) : 0);
+const byRank = (a, b) => b.r - a.r || a.s - b.s;
+class Component extends DCLogic {
+  constructor(p) {
+    super(p); this.state = this.fresh(4); this.el = {}; this.refs_ = {}; this.off = { L: 0, R: 0 }; this.pan = 0;
+    for (const k of ['world', 'clip', 'bodyL', 'bodyR', 'conL', 'conR', 'tagL', 'tagR']) this.refs_[k] = (e) => { this.el[k] = e; };
+  }
+  fresh(seed) {
+    const ids = E.shuffle(E.list(E.FULL).map((r, i, a) => ({ r, s: i - a.indexOf(r) })), E.rng(seed));
+    return { phase: 'start', pick: 0, over: null, seed, deck: ids, d17: E.count(ids.slice(0, 17).map((c) => c.r)), t: null, hands: null, phys: null, laid: [], sel: [], adv: null, msg: '', note: '', asked: 0, mine: 0, same: 0, doubted: false, pend: null, g: null, look: 'front' };
+  }
+  componentDidMount() {
+    this.still = typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: true };
+    const loop = (ms) => { this.move(ms); this.raf = requestAnimationFrame(loop); }; this.raf = requestAnimationFrame(loop);
+    this.onMove = (e) => { if (!this.drag) return; const k = this.drag.k; this.off[k] = Math.max(-170, Math.min(170, this.drag.from + (e.clientX - this.drag.x) / (this.drag.scale || 1))); }; this.onUp = () => { this.drag = null; };
+    window.addEventListener('pointermove', this.onMove); window.addEventListener('pointerup', this.onUp);
+  }
+  componentWillUnmount() { clearTimeout(this.timer); cancelAnimationFrame(this.raf); window.removeEventListener('pointermove', this.onMove); window.removeEventListener('pointerup', this.onUp); }
+  // 每帧：头转到哪，人晃到哪，轮廓和推测就跟到哪
+  move(ms) {
+    const el = this.el, goal = { front: 0, left: 450, right: -450 }[this.state.look], calm = this.still.matches;
+    this.pan = calm || Math.abs(goal - this.pan) < 0.5 ? goal : this.pan + (goal - this.pan) * 0.14;
+    const sway = (k) => this.off[k] + (calm ? 0 : Math.sin(ms / (k === 'L' ? 1500 : 1900) + (k === 'L' ? 0 : 2)) * 11), put = (e, x, sc) => { if (e) e.style.transform = `translateX(${(x / (sc || 1)).toFixed(1)}px)`; };
+    put(el.world, this.pan); put(el.clip, this.pan);
+    for (const k of ['L', 'R']) { const s = sway(k), side = k === 'L' ? 'left' : 'right', on = this.state.look === side, rest = on ? goal : 0; put(el['body' + k], s); if (el['con' + k]) el['con' + k].setAttribute('transform', `translate(${s.toFixed(1)} 0)`);
+      let x = this.pan - rest + s; if (this.state.look === 'front' && Math.abs(this.pan) < 40) x = k === 'L' ? Math.max(-10, x) : Math.min(10, x); put(el['tag' + k], x, 2); }
+  }
+  grab(k) { return (e) => { const r = e.currentTarget.getBoundingClientRect(); this.drag = { k, x: e.clientX, from: this.off[k], scale: r.width / 400 }; }; }
+  later(f, ms) { clearTimeout(this.timer); this.timer = setTimeout(() => (this.state.over ? this.later(f, 400) : f()), ms); }
+  begin(who) {                       // who：0 左边、1 我、2 右边 是地主
+    const d = this.state.deck, me = [1, 0, 2][who], z = { me: d.slice(0, 17), left: d.slice(17, 34), right: d.slice(34, 51) }, lord = ['left', 'me', 'right'][who]; z[lord] = z[lord].concat(d.slice(51));
+    const t = E.openTable({ me, hand: E.count(z.me.map((c) => c.r)) }), phys = [0, 1, 2].map((i) => z[E.zoneOf(t, i)].slice().sort(byRank)), hands = phys.map((p) => E.count(p.map((c) => c.r)));
+    this.setState({ t, hands, phys, laid: [], pick: 0, ...this.next(t, hands) });
+  }
+  next(t, hands) {
+    const won = hands.findIndex((h) => !E.total(h)); if (won >= 0) return { phase: 'end', won, look: 'front' };
+    const g = guessHands(t);
+    if (E.turnOf(t) === t.me) return { g, phase: 'mine', look: 'front', adv: E.advise(t, { samples: 40, width: 8 }), msg: '点手牌可以选牌。' };
+    this.later(() => this.opponent(), 1500); return { g, phase: 'watch', msg: '' };
+  }
+  take(seat, cards) { const left = this.state.phys[seat].slice(), got = []; for (const r of cards) got.push(left.splice(left.findIndex((c) => c.r === r), 1)[0]); return { left, got: got.sort((a, b) => a.r - b.r || a.s - b.s) }; }
+  opponent() {
+    const { t, hands } = this.state, seat = E.turnOf(t), v = E.viewOf(t), cards = E.greedy({ ...v, seat, hand: hands[seat] }) || [];
+    this.setState({ pend: cards });
+    const m = cards.length ? E.classify(cards) : null, odd = m && ['single', 'pair', 'triple'].includes(m.type) && CONFUSE[m.main] !== undefined;
+    if (odd && !this.state.doubted) return this.later(() => this.setState({ phase: 'doubt', doubted: true, asked: this.state.asked + 1, pick: 0, look: 'front', opts: [cards.map(() => CONFUSE[m.main]), cards] }), 1300);
+    this.later(() => this.commit(cards), 1300);
+  }
+  commit(cards, extra) {
+    const { t, hands, phys, laid } = this.state, seat = E.turnOf(t), h = hands.slice(), p = phys.slice(), k = this.take(seat, cards); h[seat] = E.minus(h[seat], cards); p[seat] = k.left;
+    const n = E.add(t, cards); this.setState({ t: n, hands: h, phys: p, laid: [...laid, k.got], pend: null, sel: [], pick: 0, note: '', ...(extra || {}), ...this.next(n, h) });
+  }
+  play(cards) {
+    const s = this.state; if (s.phase !== 'mine') return;
+    const prev = E.viewOf(s.t).prev, m = cards.length ? E.classify(cards) : null;
+    if (cards.length ? !m || !E.beats(m, prev) : !prev) return this.setState({ msg: cards.length ? '这手牌不合规，换一手。' : '这轮你先出，不能不出。' });
+    if (E.same(cards, s.adv.cards)) return this.commit(cards, { mine: s.mine + 1, same: s.same + 1 });
+    this.setState({ phase: 'differ', pend: cards, pick: 0, msg: '', asked: s.asked + 1, look: 'front' });
+  }
+  count() { const s = this.state; if (s.over !== null) return s.over === 'fix' ? Math.min(3, s.t.log.length) : 0; return { start: 2, role: 3, doubt: 2, differ: 2 }[s.phase] || 0; }
+  slide(d) {
+    const s = this.state, n = this.count(); if (n) return this.setState({ pick: (s.pick + d + n) % n });
+    if (s.over !== null) return;
+    if (s.phase === 'hand' && d < 0) return this.setState({ phase: 'short' });
+    if (!['watch', 'mine'].includes(s.phase)) return;
+    if (d > 0) this.setState({ over: 'book', look: 'front' }); else if (s.t.log.length) this.setState({ over: 'fix', pick: 0, look: 'front' }); else this.setState({ msg: '还没有出牌记录可改。' });
+  }
+  tap() {
+    const s = this.state;
+    if (s.over === 'fix') return this.setState({ over: 'same' }); if (s.over !== null) return;
+    if (s.phase === 'start') return this.setState({ phase: s.pick ? 'off' : 'fan', pick: 0 });
+    if (s.phase === 'off') return this.setState({ phase: 'start', pick: 0 });
+    if (s.phase === 'fan') return this.setState({ phase: 'short' });
+    if (s.phase === 'short') return this.setState({ phase: 'hand' });
+    if (s.phase === 'hand') return this.setState({ phase: 'role', pick: 1 });
+    if (s.phase === 'role') return this.begin(s.pick);
+    if (s.phase === 'doubt') return this.commit(s.opts[1], { note: s.pick ? '' : '桌上其实是另一个。真机会按你说的记，试玩里先替你改对。' });
+    if (s.phase === 'differ') return s.pick ? this.setState({ phase: 'mine', pend: null, pick: 0, sel: [] }) : this.commit(s.pend, { mine: s.mine + 1 });
+    if (s.phase === 'end') { clearTimeout(this.timer); return this.setState(this.fresh(s.seed + 1)); }
+  }
+  dbl() { if (this.state.over !== null) this.setState({ over: null, pick: 0 }); }
+  seat(z) { return [0, 1, 2].find((i) => E.zoneOf(this.state.t, i) === z); }
+  name(seat) { return SIDE[E.zoneOf(this.state.t, seat)]; }
+  answer(i) {
+    const s = this.state, rem = E.hidden(s.t), f = E.factsOf(s.t), h = E.handOf(s.t);
+    if (i === 0) return { cards: row([14], { w: 72, mode: h[14] ? 'solid' : 'line', dim: !h[14] && !rem[14] }), big: h[14] ? '在你手里' : rem[14] ? '还没出' : '已经出了', lines: !h[14] && rem[14] ? [`左边${ODDS(s.g[this.seat('left')].any[14])}，右边${ODDS(s.g[this.seat('right')].any[14])}，只是推测`] : [] };
+    if (i === 1) return { cards: row(new Array(rem[12]).fill(12), { w: 60 }), big: rem[12] ? `外面还有 ${rem[12]} 张` : '外面没有 2 了', lines: [`你手里有 ${h[12]} 张`] };
+    if (i === 2) { const b = E.FULL.map((_, r) => r).filter((r) => r < 13 && rem[r] === 4); return { cards: row(b.concat(f.rocket ? [13, 14] : []), { w: 52, max: 420, mode: 'guess' }), big: b.length || f.rocket ? '有可能' : '没有了', lines: [b.length || f.rocket ? '这些牌都还没露过面，不一定在一个人手里' : '每种牌都至少露过一张，双王也不齐'] }; }
+    if (E.turnOf(s.t) !== s.t.me || !s.adv) return { big: '还没轮到你' };
+    return { cards: row(s.adv.cards, { w: 60, max: 400, mode: 'solid' }), big: s.adv.cards.length ? `出${E.call(s.adv.cards)}` : '不出' };
+  }
+  tagOf(z) {
+    const s = this.state; if (!s.t || !s.g || s.over !== null || !['watch', 'mine'].includes(s.phase)) return []; if (s.look !== 'front' && s.look !== z) return [];
+    const i = this.seat(z); return [tag({ side: z, wide: s.look === z, lord: i === 0, name: `${SIDE[z]}${i === 0 ? ' 地主' : s.t.me === 0 ? ' 农民' : ' 队友'}`, left: E.leftOf(s.t)[i], rem: E.hidden(s.t), g: s.g[i] })];
+  }
+  screen() {
+    const s = this.state, S = SCREENS, tiles = E.list(s.d17), side = s.look !== 'front';
+    if (s.over === 'book') return S.book(E.hidden(s.t));
+    if (s.over === 'fix') return S.fix(s.t.log.slice(-3).reverse().map((x) => ({ cards: x.cards, t: `${this.name(x.seat)} ${E.call(x.cards)}` })), s.pick);
+    if (s.over === 'same') return S.same('这手已经和桌上一致');
+    if (s.over !== null) return S.ask(ASKS[s.over], this.answer(s.over));
+    if (s.phase === 'short') return S.short(tiles, 9);
+    if (s.phase === 'hand') return S.hand(tiles);
+    if (s.phase === 'role') return S.role(s.pick, s.d17);
+    if (s.phase === 'doubt') return S.doubt(this.name(E.turnOf(s.t)), s.opts.map((c) => ({ cards: c, t: E.call(c) })), s.pick);
+    if (s.phase === 'differ') return S.differ(s.pend, E.call(s.pend), s.pick);
+    if (s.phase === 'end') { const win = (s.won === 0) === (s.t.me === 0); return S.end({ win, tag: s.won === 0 ? '地主赢' : '农民赢', big: win ? '你赢了' : '这局输了', lines: [`你出了 ${s.mine} 手，${s.same} 手和建议一样`, `问了你 ${s.asked} 次，其余自动记下`] }); }
+    if (s.phase === 'watch') { const l = s.t.log[s.t.log.length - 1], who = this.name(E.turnOf(s.t)); return S.play({ side, title: `看${who}`, sub: l ? `刚记下 ${this.name(l.seat)}${E.call(l.cards)}` : '', rem: E.hidden(s.t), wait: `等${who}出牌` }); }
+    if (s.phase === 'mine') {
+      const v = E.viewOf(s.t), a = s.adv, on = v.prev && s.t.log.filter((x) => x.cards.length).pop(), b = a.second, say = a.cards.length ? `出 ${E.call(a.cards)}` : '不出', mate = on && s.t.me !== 0 && on.seat !== 0;
+      return S.play({ side, mine: true, title: '轮到你', sub: !on ? '这轮你先出' : `${a.cards.length ? '压' : ''}${this.name(on.seat)}${mate ? '队友' : ''}${a.cards.length ? '的' : '出了'}${E.call(on.cards)}`, rem: E.hidden(s.t), cards: a.cards, say, alt: b ? b.cards : null, altSay: b ? (b.cards.length ? '备选' : '备选 不出') : '' });
+    }
+    return S[s.phase](s.pick);
+  }
+  status() {
+    const s = this.state, o = s.over;
+    if (typeof o === 'number') return '回答由仓库里的账本算出。语音唤醒还没接上。';
+    if (o === 'book') return '张数由仓库里的账本实时算出。';
+    if (o) return '账本能改早先记错的一手。手动改账的入口是设想。';
+    if (s.look !== 'front' && s.t && ['watch', 'mine'].includes(s.phase)) return '推测是原型里新写的算法，只和电脑牌手试过。推测跟着人走还没在真机上做。';
+    return { start: '设想，还没做。', off: '设想，还没做。', fan: '还没做成。真实手牌照片认全的比例很低。', short: '还没做成。真实手牌照片认全的比例很低。', hand: '还没做成。真实手牌照片认全的比例很低。', role: '设想。叫地主还没做，这里只让你说结果。',
+      watch: '记账和核对已有程序。认牌在这里是模拟的，真实照片还认不稳。', doubt: '“看不准就问你”的规则已有。', mine: '建议由仓库里的推演程序现算。人身上的推测是新写的，还没用真人验证。', differ: '“和建议不同就再问”的规则已有。', end: '设想，还没做。' }[s.phase];
+  }
+  renderVals() {
+    const s = this.state, t = s.t, live = !!t && ['watch', 'mine'].includes(s.phase) && s.over === null, mine = s.phase === 'mine' && s.over === null;
+    const show = !['start', 'off'].includes(s.phase), tight = ['fan', 'short'].includes(s.phase);
+    const held = !t ? s.deck.slice(0, 17).sort(byRank) : s.phase === 'differ' ? this.take(t.me, s.pend).left : s.phys[t.me], step = Math.min(56, 960 / Math.max(1, held.length));
+    const hand = !show ? [] : held.map((c, i) => { const on = s.sel.includes(i); return { ...paper(c, { w: 112, h: 190, ml: i ? step - 112 - (tight && i === 8 ? 38 : 0) : 0, mt: on ? 0 : 26, fs: 34, cur: mine ? 'pointer' : 'default' }), on, label: `手牌 ${E.RANKS[c.r]}`, tap: () => mine && this.setState({ sel: on ? s.sel.filter((x) => x !== i) : [...s.sel, i], msg: '' }) }; });
+    const at = (z) => { if (!t) return []; const i = this.seat(z); if (E.turnOf(t) === i) return s.pend ? this.take(i, s.pend).got : []; const n = t.log.length; for (let k = n - 1; k >= Math.max(0, n - 2); k--) if (t.log[k].seat === i) return s.laid[k]; return []; };
+    const L = at('left'), R = at('right'), M = at('me'), marks = [];
+    const mk = (cards, x, y, max, label) => { if (!cards.length) return; const w = pileW(cards.length, max), a = x - 10, b = x + w + 10, c = y - 10, d = y + 104, q = 20; marks.push({ d: `M${a} ${c + q}V${c}H${a + q}M${b - q} ${c}H${b}V${c + q}M${b} ${d - q}V${d}H${b - q}M${a + q} ${d}H${a}V${d - q}`, x: x + w / 2, y: c - 12, t: label }); };
+    if (live && s.phase === 'watch') { mk(L, 254, 478, 250, ''); mk(R, 1186 - pileW(R.length, 250), 478, 250, ''); }
+    const backs = (z) => { const n = !t ? (show ? 17 : 0) : s.phys[this.seat(z)].length - (s.pend && E.turnOf(t) === this.seat(z) ? s.pend.length : 0), mid = (n - 1) / 2; return Array.from({ length: n }, (_, i) => ({ tr: `rotate(${((i - mid) * Math.min(7, 84 / Math.max(1, n))).toFixed(1)} 200 400)` })); };
+    const line = (z) => { const turn = live && E.zoneOf(t, E.turnOf(t)) === z; return { w: turn ? 6 : 3, dash: turn ? '0' : '3 11', o: live ? 1 : 0 }; };
+    const off = !live;
+    return { ...this.refs_, h: this.screen(), hudL: this.tagOf('left'), hudR: this.tagOf('right'), hand, pileL: pile(L, 250), pileR: pile(R, 250), pileM: s.phase === 'mine' ? [] : pile(M, 480), marks, backsL: backs('left'), backsR: backs('right'), lineL: line('left'), lineR: line('right'), grabL: this.grab('L'), grabR: this.grab('R'),
+      lookL: () => this.setState({ look: 'left' }), lookF: () => this.setState({ look: 'front' }), lookR: () => this.setState({ look: 'right' }), sL: lookBtn(s.look === 'left'), sF: lookBtn(s.look === 'front'), sR: lookBtn(s.look === 'right'),
+      fwd: () => this.slide(1), back: () => this.slide(-1), tap: () => this.tap(), dbl: () => this.dbl(),
+      follow: () => mine && this.play(s.adv.cards), playSel: () => mine && (s.sel.length ? this.play(s.sel.map((i) => held[i].r)) : this.setState({ msg: '先点手牌选牌。' })), pass: () => mine && this.play([]),
+      notMine: !mine, noTable: off, primaryStyle: btn(!mine, true), actStyle: btn(!mine) + ';font-size:15px', askStyle: btn(off) + ';font-size:15px',
+      asks: ASKS.map((q, i) => ({ t: q, go: () => { if (live) this.setState({ over: i, pick: 0, look: 'front' }); } })), msg: s.note || s.msg || (!t ? '先用眼镜腿手势走完开局。' : ''), status: this.status() };
+  }
+}
+
+
+startBoard(Component);
+</script>
+</body>
+</html>

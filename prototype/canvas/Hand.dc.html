@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>2 认手牌，少了就重看（还没做成）</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+body{margin:0}
+button:focus-visible{outline:3px solid #2f6fed;outline-offset:2px}
+</style>
+</helmet>
+<div style="width:480px;height:352px;box-sizing:border-box;background:#000000;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:10px;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<div style="width:460px;box-sizing:border-box;border:2px solid rgba(64,255,94,0.6);border-radius:12px;padding:12px 18px;display:flex;flex-direction:column;gap:10px;color:#40ff5e">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><span style="font-size:18px;font-weight:700;line-height:24px">认手牌</span><span style="font-size:15px;line-height:22px;color:rgba(64,255,94,0.8)">应有 17 张</span></div>
+<div style="font-size:24px;font-weight:700;line-height:32px;text-wrap:balance">认到 16 张，少 1 张</div>
+<div style="display:flex;flex-wrap:wrap;gap:6px"><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">3</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">4</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">4</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">5</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">6</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">6</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">7</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">8</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">9</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">10</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">J</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">Q</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">K</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">A</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">2</span><span style="box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;width:36px;font-size:17px">小</span></div>
+<div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:16px;line-height:24px">有牌被挡住了，再展开一点。</span></div>
+<div style="border-top:1px solid rgba(64,255,94,0.4);padding-top:8px;font-size:14px;line-height:20px;color:rgba(64,255,94,0.8)">单击 重看</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":480,"height":352}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+</body>
+</html>

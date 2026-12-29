@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桌游高手：Rokid 眼镜斗地主助手原型</title>
+<meta name="description" content="可以直接试玩的界面原型，用于练习、教学和同桌都同意的娱乐局。">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#1b1412;color:#f7f0e6;font:400 16px/26px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+.wrap{max-width:1500px;margin:0 auto;padding:32px 24px 64px}
+h1{margin:0;font-size:32px;line-height:42px;font-weight:900}
+header p{margin:8px 0 0;max-width:46em;color:#d9cdbf}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+nav button{min-height:44px;padding:0 18px;border:1px solid #f0e6d8;border-radius:8px;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+nav button[aria-pressed=true]{background:#f7f0e6;color:#1b1412}
+#boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px 20px;align-items:start}
+h2{grid-column:1/-1;margin:16px 0 -8px;font-size:22px;line-height:32px;font-weight:700}
+figure{margin:0;min-width:0}
+figure.wide{grid-column:1/-1}
+iframe{display:block;width:100%;border:0;border-radius:8px;background:#000}
+figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;margin-top:8px}
+a{color:#f7f0e6;text-underline-offset:4px}
+button:focus-visible,a:focus-visible{outline:3px solid #f2b366;outline-offset:2px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid #6b594e;font-size:14px;line-height:24px;color:#d9cdbf}
+@media (max-width:600px){.wrap{padding:24px 16px 48px}h1{font-size:26px;line-height:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>桌游高手：眼镜斗地主助手原型</h1><p>这是界面原型，还不是能用的成品。标了“设想”或“还没做成”的部分只画了样子。只用于练习、教学和同桌都同意的娱乐局。手机上请点“全屏打开”，再横过来看。</p></header>
+<nav aria-label="版本"></nav>
+<div id="boards"></div>
+<footer>真人牌桌画面：Cui, Sunar, Su (2024), <a href="https://data.mendeley.com/datasets/bxr7kx84y6/2">A dataset of egocentric and exocentric view hands in interactive senses</a>, Mendeley Data V2，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，有裁切、拼图、压缩、压暗，叠了界面。<a href="https://github.com/catbobyman/all-your-cards-are-belong-to-us">项目代码</a></footer>
+</div>
+<script>
+const PAGES = [{"id":"real","name":"真实牌桌","items":[{"file":"Real.html","title":"真实牌桌：真人斗地主画面上叠眼镜界面","w":1760,"h":900,"play":true}]},{"id":"v3","name":"第三版","items":[{"file":"Main.html","title":"第三版：可以试玩","w":1760,"h":900,"play":true},{"file":"Icons3.html","title":"牌面图标","w":1760,"h":860,"play":false},{"file":"Language3.html","title":"视觉语言","w":1120,"h":860,"play":false},{"text":"开局"},{"file":"H01.html","title":"开局先确认","w":960,"h":704,"play":false},{"file":"H02.html","title":"认手牌，少一张就标出来（还没做成）","w":960,"h":704,"play":false},{"file":"H03.html","title":"说谁是地主（设想）","w":960,"h":704,"play":false},{"text":"轮到你"},{"file":"H04.html","title":"轮到你：只给一个建议","w":960,"h":704,"play":false},{"file":"H05.html","title":"单击再看其他打法","w":960,"h":704,"play":false},{"file":"H06.html","title":"精简显示：给熟手用，双击切换","w":960,"h":704,"play":false},{"text":"看别人"},{"file":"H07.html","title":"转头看左边：推测稳在胸前","w":960,"h":704,"play":false},{"file":"H08.html","title":"连着三次看法一致才记","w":960,"h":704,"play":false},{"file":"H09.html","title":"空桌不等于不出，等确认","w":960,"h":704,"play":false},{"text":"拿不准的时候"},{"file":"H10.html","title":"没看清：选一个，或直接说","w":960,"h":704,"play":false},{"file":"H11.html","title":"说出来就记（设想）","w":960,"h":704,"play":false},{"file":"H12.html","title":"没照建议出，也问一句","w":960,"h":704,"play":false},{"text":"改账和查牌"},{"file":"H13.html","title":"改账：先挑哪一手（设想）","w":960,"h":704,"play":false},{"file":"H14.html","title":"改账：重看，或者说出来（设想）","w":960,"h":704,"play":false},{"file":"H15.html","title":"还没露面的牌","w":960,"h":704,"play":false},{"text":"提问和收尾"},{"file":"H16.html","title":"开口问","w":960,"h":704,"play":false},{"file":"H17.html","title":"这局结束（设想）","w":960,"h":704,"play":false}]},{"id":"v2","name":"第二版","items":[{"file":"V2Main.html","title":"第二版：可以试玩","w":1760,"h":900,"play":true},{"file":"Icons.html","title":"牌面图标","w":1760,"h":860,"play":false},{"file":"Language.html","title":"视觉语言","w":1120,"h":860,"play":false},{"text":"开局"},{"file":"G01.html","title":"开局先确认","w":960,"h":704,"play":false},{"file":"G02.html","title":"认手牌，少一张就标出来（还没做成）","w":960,"h":704,"play":false},{"file":"G03.html","title":"说谁是地主（设想）","w":960,"h":704,"play":false},{"text":"打牌中"},{"file":"G04.html","title":"轮到你：建议篮在下，推测在两边人身上","w":960,"h":704,"play":false},{"file":"G05.html","title":"转头看左边：推测盖在他手牌上","w":960,"h":704,"play":false},{"file":"G06.html","title":"不出","w":960,"h":704,"play":false},{"text":"拿不准的时候"},{"file":"G07.html","title":"没看清就问","w":960,"h":704,"play":false},{"file":"G08.html","title":"没照建议出，也问一句","w":960,"h":704,"play":false},{"file":"G09.html","title":"改账（设想）","w":960,"h":704,"play":false},{"text":"查牌和收尾"},{"file":"G10.html","title":"还没露面的牌","w":960,"h":704,"play":false},{"file":"G11.html","title":"开口问","w":960,"h":704,"play":false},{"file":"G12.html","title":"这局结束（设想）","w":960,"h":704,"play":false}]},{"id":"v1","name":"第一版","items":[{"file":"V1Main.html","title":"可以试玩的原型","w":1440,"h":900,"play":true},{"text":"开局"},{"file":"Start.html","title":"1 开局先确认","w":480,"h":352,"play":false},{"file":"Hand.html","title":"2 认手牌，少了就重看（还没做成）","w":480,"h":352,"play":false},{"file":"Role.html","title":"3 说谁是地主（设想）","w":480,"h":352,"play":false},{"text":"打牌中"},{"file":"Watch.html","title":"4 别人出牌，只留一小条","w":480,"h":352,"play":false},{"file":"Mine.html","title":"5 轮到你，一句建议","w":480,"h":352,"play":false},{"file":"Book.html","title":"6 前滑看记牌","w":480,"h":352,"play":false},{"text":"拿不准的时候"},{"file":"Doubt.html","title":"7 没看清就问","w":480,"h":352,"play":false},{"file":"Differ.html","title":"8 没照建议出，也问一句","w":480,"h":352,"play":false},{"file":"Fix.html","title":"9 后滑改账（设想）","w":480,"h":352,"play":false},{"text":"提问和收尾"},{"file":"Ask.html","title":"10 随时开口问","w":480,"h":352,"play":false},{"file":"End.html","title":"11 这局结束（设想）","w":480,"h":352,"play":false}]}], FIRST = "real", nav = document.querySelector('nav'), box = document.getElementById('boards');
+const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+function show(id) {
+  const page = PAGES.find((p) => p.id === id) || PAGES.find((p) => p.id === FIRST);
+  [...nav.children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === page.id));
+  box.replaceChildren(...page.items.map((i) => {
+    if (i.text) return el('h2', { textContent: i.text });
+    const f = el('iframe', { title: i.title, loading: 'lazy', src: i.file }); f.style.aspectRatio = `${i.w} / ${i.h}`;
+    return el('figure', { className: i.play ? 'wide' : '' }, f, el('figcaption', {}, el('span', { textContent: i.title }), el('a', { href: i.file, target: '_blank', rel: 'noopener', textContent: '全屏打开' })));
+  }));
+}
+for (const p of PAGES) { const b = el('button', { textContent: p.name, onclick: () => { history.replaceState(null, '', '#' + p.id); show(p.id); } }); b.dataset.id = p.id; nav.append(b); }
+addEventListener('hashchange', () => show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
