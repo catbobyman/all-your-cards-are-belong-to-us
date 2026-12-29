@@ -1,0 +1,6 @@
+/* 只含原型用到的字。字体来自 Google Fonts，许可 SIL OFL 1.1，见 OFL-*.txt */
+@font-face{font-family:'Noto Sans SC';font-weight:400;font-display:swap;src:url(noto-sans-sc-400.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:500;font-display:swap;src:url(noto-sans-sc-500.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:700;font-display:swap;src:url(noto-sans-sc-700.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:900;font-display:swap;src:url(noto-sans-sc-900.woff2) format('woff2')}
+@font-face{font-family:'Saira Extra Condensed';font-weight:700;font-display:swap;src:url(saira-700.woff2) format('woff2')}

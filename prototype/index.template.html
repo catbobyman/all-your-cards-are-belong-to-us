@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桌游高手：Rokid 眼镜斗地主助手原型</title>
+<meta name="description" content="可以直接试玩的界面原型，用于练习、教学和同桌都同意的娱乐局。">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#1b1412;color:#f7f0e6;font:400 16px/26px 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif}
+.wrap{max-width:1500px;margin:0 auto;padding:32px 24px 64px}
+h1{margin:0;font-size:32px;line-height:42px;font-weight:900}
+header p{margin:8px 0 0;max-width:46em;color:#d9cdbf}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+nav button{min-height:44px;padding:0 18px;border:1px solid #f0e6d8;border-radius:8px;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer}
+nav button[aria-pressed=true]{background:#f7f0e6;color:#1b1412}
+#boards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px 20px;align-items:start}
+h2{grid-column:1/-1;margin:16px 0 -8px;font-size:22px;line-height:32px;font-weight:700}
+figure{margin:0;min-width:0}
+figure.wide{grid-column:1/-1}
+iframe{display:block;width:100%;border:0;border-radius:8px;background:#000}
+figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;margin-top:8px}
+a{color:#f7f0e6;text-underline-offset:4px}
+button:focus-visible,a:focus-visible{outline:3px solid #f2b366;outline-offset:2px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid #6b594e;font-size:14px;line-height:24px;color:#d9cdbf}
+@media (max-width:600px){.wrap{padding:24px 16px 48px}h1{font-size:26px;line-height:36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>桌游高手：眼镜斗地主助手原型</h1><p>这是界面原型，还不是能用的成品。标了“设想”或“还没做成”的部分只画了样子。只用于练习、教学和同桌都同意的娱乐局。手机上请点“全屏打开”，再横过来看。</p></header>
+<nav aria-label="版本"></nav>
+<div id="boards"></div>
+<footer>真人牌桌画面：Cui, Sunar, Su (2024), <a href="https://data.mendeley.com/datasets/bxr7kx84y6/2">A dataset of egocentric and exocentric view hands in interactive senses</a>, Mendeley Data V2，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>，有裁切、拼图、压缩、压暗，叠了界面。<a href="https://github.com/catbobyman/all-your-cards-are-belong-to-us">项目代码</a></footer>
+</div>
+<script>
+const PAGES = __PAGES__, FIRST = __FIRST__, nav = document.querySelector('nav'), box = document.getElementById('boards');
+const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+function show(id) {
+  const page = PAGES.find((p) => p.id === id) || PAGES.find((p) => p.id === FIRST);
+  [...nav.children].forEach((b) => b.setAttribute('aria-pressed', b.dataset.id === page.id));
+  box.replaceChildren(...page.items.map((i) => {
+    if (i.text) return el('h2', { textContent: i.text });
+    const f = el('iframe', { title: i.title, loading: 'lazy', src: i.file }); f.style.aspectRatio = `${i.w} / ${i.h}`;
+    return el('figure', { className: i.play ? 'wide' : '' }, f, el('figcaption', {}, el('span', { textContent: i.title }), el('a', { href: i.file, target: '_blank', rel: 'noopener', textContent: '全屏打开' })));
+  }));
+}
+for (const p of PAGES) { const b = el('button', { textContent: p.name, onclick: () => { history.replaceState(null, '', '#' + p.id); show(p.id); } }); b.dataset.id = p.id; nav.append(b); }
+addEventListener('hashchange', () => show(location.hash.slice(1)));
+show(location.hash.slice(1));
+</script>
+</body>
+</html>

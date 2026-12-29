@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>精简显示：给熟手用，双击切换</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Saira+Extra+Condensed:wght@700&display=swap">
+<style>
+body{margin:0}
+button:focus-visible{outline:3px solid #f2b366;outline-offset:2px}
+</style>
+</helmet>
+<div style="position:relative;width:960px;height:704px;overflow:hidden;background:#000;color:#40ff5e;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<div style="position:absolute;left:0;top:0;width:480px;height:352px;transform:scale(2);transform-origin:0 0">
+<div style="position:absolute;left:8px;top:0;width:116px;height:260px"><div style="position:absolute;right:0;align-items:flex-end;top:22px;display:flex;flex-direction:column"><span style="display:flex;align-items:center;gap:5px;font-size:16px;font-weight:700;line-height:22px;white-space:nowrap"><svg aria-hidden="true" viewBox="0 0 32 32" style="width:18px;height:18px"><path d="M6 24L3.5 9L10.8 14.5L16 4.5L21.2 14.5L28.5 9L26 24Z" fill="currentColor"></path></svg>左边 地主</span><span style="display:flex;align-items:baseline;gap:3px"><span style="font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:54px;line-height:52px">13</span><span style="font-size:16px">张</span></span></div><div style="position:absolute;left:0;top:140px;display:flex;gap:8px"></div></div><div style="position:absolute;left:356px;top:0;width:116px;height:260px"><div style="position:absolute;left:0;align-items:flex-start;top:22px;display:flex;flex-direction:column"><span style="display:flex;align-items:center;gap:5px;font-size:16px;font-weight:700;line-height:22px;white-space:nowrap">右边 队友</span><span style="display:flex;align-items:baseline;gap:3px"><span style="font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:54px;line-height:52px">15</span><span style="font-size:16px">张</span></span></div><div style="position:absolute;right:0;top:140px;display:flex;gap:8px"></div></div>
+
+<div style="position:absolute;left:128px;right:128px;top:10px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center"><span style="font-size:28px;font-weight:900;line-height:36px;white-space:nowrap">轮到你</span><span style="font-size:17px;font-weight:700;line-height:24px;text-wrap:balance">压左边的一对9</span></div><div style="position:absolute;left:84px;bottom:6px;width:300px;height:146px"><div style="position:absolute;left:0;right:0;top:4px;display:flex;justify-content:center"><span style="position:relative;box-sizing:border-box;flex:none;display:block;overflow:hidden;width:58px;height:82px;margin-left:0px;border-radius:8px;transform:translateY(2.4499999999999997px) rotate(-3.5deg);background:#40ff5e;color:#000;border:2px solid #000;"><span style="position:absolute;left:0;right:0;bottom:0;height:0%;background:rgba(64,255,94,0.34)"></span><span style="position:absolute;left:6px;top:2px;font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:27px;line-height:29px">J</span><svg aria-hidden="true" viewBox="0 0 32 32" style="position:absolute;right:6px;bottom:6px;width:37px;height:37px"><path d="M8.5 20.5H23.5M16 21V27" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16 2L19.6 7.5V19H12.4V7.5ZM13.8 28.2a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0" fill="currentColor"></path></svg></span><span style="position:relative;box-sizing:border-box;flex:none;display:block;overflow:hidden;width:58px;height:82px;margin-left:6px;border-radius:8px;transform:translateY(2.4499999999999997px) rotate(3.5deg);background:#40ff5e;color:#000;border:2px solid #000;"><span style="position:absolute;left:0;right:0;bottom:0;height:0%;background:rgba(64,255,94,0.34)"></span><span style="position:absolute;left:6px;top:2px;font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:27px;line-height:29px">J</span><svg aria-hidden="true" viewBox="0 0 32 32" style="position:absolute;right:6px;bottom:6px;width:37px;height:37px"><path d="M8.5 20.5H23.5M16 21V27" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16 2L19.6 7.5V19H12.4V7.5ZM13.8 28.2a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0" fill="currentColor"></path></svg></span></div><svg aria-hidden="true" viewBox="0 0 320 66" style="position:absolute;left:0;bottom:0;width:300px;height:62px"><path d="M4 6Q160 30 316 6L292 50Q160 72 28 50Z" fill="#000" stroke="#40ff5e" stroke-width="2.5" stroke-linejoin="round"></path><path d="M9 14Q160 38 311 14" fill="none" stroke="#40ff5e" stroke-opacity="0.45" stroke-width="1.5"></path><path d="M22 18L38 52M42 21L30 50M298 18L282 52M278 21L290 50" stroke="#40ff5e" stroke-opacity="0.45" stroke-width="1.5"></path></svg><span style="position:absolute;left:0;right:0;bottom:9px;text-align:center;font-weight:900;line-height:30px;font-size:24px">出 一对J</span></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":960,"height":704}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>试玩一局</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<style>
+body{margin:0}
+button:focus-visible{outline:3px solid #2f6fed;outline-offset:2px}
+</style>
+</helmet>
+<div style="width:1440px;height:900px;box-sizing:border-box;display:flex;overflow:hidden;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;background:#1a2228">
+<main style="position:relative;width:1040px;height:900px;flex:none;overflow:hidden;background:#1a2228">
+<div aria-hidden="true" style="position:absolute;left:90px;top:150px;width:110px;height:136px;border-radius:50%;background:#2a363e"></div><div aria-hidden="true" style="position:absolute;left:30px;top:276px;width:230px;height:220px;border-radius:100px 100px 0 0;background:#2a363e"></div>
+<div aria-hidden="true" style="position:absolute;left:840px;top:150px;width:110px;height:136px;border-radius:50%;background:#2a363e"></div><div aria-hidden="true" style="position:absolute;left:780px;top:276px;width:230px;height:220px;border-radius:100px 100px 0 0;background:#2a363e"></div>
+<div aria-hidden="true" style="position:absolute;left:-180px;top:330px;width:1400px;height:1100px;border-radius:50% 50% 0 0 / 34% 34% 0 0;background:#26443f;border-top:14px solid #3a2f28"></div>
+<div style="position:absolute;left:40px;top:404px;width:330px;display:flex;flex-direction:column;gap:10px"><span style="align-self:flex-start;font-size:15px;line-height:22px;color:#e8ece8">{{leftName}}</span><div style="display:flex;height:92px;padding-left:2px"><sc-for list="{{pileL}}" as="c" hint-placeholder-count="0"><span style="{{c.style}}">{{c.t}}</span></sc-for></div></div>
+<div style="position:absolute;right:40px;top:404px;width:330px;display:flex;flex-direction:column;align-items:flex-end;gap:10px"><span style="font-size:15px;line-height:22px;color:#e8ece8">{{rightName}}</span><div style="display:flex;height:92px"><sc-for list="{{pileR}}" as="c" hint-placeholder-count="0"><span style="{{c.style}}">{{c.t}}</span></sc-for></div></div>
+<div style="position:absolute;left:320px;top:548px;width:400px;display:flex;flex-direction:column;align-items:center;gap:8px"><span style="font-size:15px;line-height:22px;color:#e8ece8">{{myName}}</span><div style="display:flex;height:92px"><sc-for list="{{pileM}}" as="c" hint-placeholder-count="0"><span style="{{c.style}}">{{c.t}}</span></sc-for></div></div>
+<div style="position:absolute;left:0;right:0;top:716px;height:184px;display:flex;justify-content:center"><sc-for list="{{hand}}" as="c" hint-placeholder-count="17"><button onClick="{{c.tap}}" aria-pressed="{{c.on}}" aria-label="{{c.label}}" style="{{c.style}}">{{c.t}}</button></sc-for></div>
+<div aria-live="polite" style="position:absolute;left:280px;top:16px;width:480px;height:352px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:10px;box-sizing:border-box">
+<div style="width:460px;box-sizing:border-box;border:2px solid rgba(64,255,94,0.6);border-radius:12px;padding:12px 18px;display:flex;flex-direction:column;gap:10px;color:#40ff5e">
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><span style="font-size:18px;font-weight:700;line-height:24px">{{h.title}}</span><span style="font-size:15px;line-height:22px;color:rgba(64,255,94,0.8)">{{h.tag}}</span></div>
+<sc-if value="{{h.hasBig}}" hint-placeholder-val="{{ true }}"><div style="font-size:24px;font-weight:700;line-height:32px;text-wrap:balance">{{h.big}}</div></sc-if>
+<sc-if value="{{h.hasTiles}}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{h.tiles}}" as="c" hint-placeholder-count="2"><span style="{{c.style}}">{{c.t}}</span></sc-for></div></sc-if>
+<sc-if value="{{h.hasOptions}}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{h.options}}" as="c" hint-placeholder-count="2"><span style="{{c.style}}">{{c.t}}</span></sc-for></div></sc-if>
+<sc-if value="{{h.hasGrid}}" hint-placeholder-val="{{ false }}"><div style="display:grid;grid-template-columns:repeat(8, minmax(0, 1fr));gap:6px"><sc-for list="{{h.grid}}" as="c" hint-placeholder-count="15"><div style="{{c.style}}"><span style="font-size:14px;line-height:18px">{{c.r}}</span><span style="font-size:22px;font-weight:700;line-height:28px">{{c.n}}</span></div></sc-for></div></sc-if>
+<sc-if value="{{h.hasLines}}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;gap:2px"><sc-for list="{{h.lines}}" as="c" hint-placeholder-count="2"><span style="font-size:16px;line-height:24px">{{c.t}}</span></sc-for></div></sc-if>
+<sc-if value="{{h.hasFoot}}" hint-placeholder-val="{{ true }}"><div style="border-top:1px solid rgba(64,255,94,0.4);padding-top:8px;font-size:14px;line-height:20px;color:rgba(64,255,94,0.8)">{{h.foot}}</div></sc-if>
+</div>
+</div>
+</main>
+<aside style="width:400px;height:900px;box-sizing:border-box;padding:28px;background:#eef0ec;color:#161a18;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;flex-direction:column;gap:6px"><h1 style="margin:0;font-size:24px;line-height:32px;font-weight:700">桌游高手：试玩一局</h1><p style="margin:0;font-size:15px;line-height:24px;color:#454c48">左边是你戴着眼镜看到的牌桌，绿色部分是眼镜显示。用下面的按钮代替真实操作。</p></div>
+<section style="display:flex;flex-direction:column;gap:10px"><h2 style="margin:0;font-size:16px;line-height:24px">眼镜腿手势</h2><div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px">
+<button onClick="{{fwd}}" style="height:48px;border:1px solid #161a18;border-radius:8px;background:#fff;color:#161a18;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">前滑</button><button onClick="{{back}}" style="height:48px;border:1px solid #161a18;border-radius:8px;background:#fff;color:#161a18;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">后滑</button><button onClick="{{tap}}" style="height:48px;border:1px solid #161a18;border-radius:8px;background:#fff;color:#161a18;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">单击</button><button onClick="{{dbl}}" style="height:48px;border:1px solid #161a18;border-radius:8px;background:#fff;color:#161a18;font-family:inherit;font-size:16px;font-weight:500;cursor:pointer">双击</button></div></section>
+<section style="display:flex;flex-direction:column;gap:10px"><h2 style="margin:0;font-size:16px;line-height:24px">你在桌上的动作</h2>
+<button onClick="{{follow}}" disabled="{{notMine}}" style="{{primaryStyle}}">照建议出</button>
+<div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px"><button onClick="{{playSel}}" disabled="{{notMine}}" style="{{actStyle}}">打出选中的牌</button><button onClick="{{pass}}" disabled="{{notMine}}" style="{{actStyle}}">不出</button></div>
+<p style="margin:0;min-height:22px;font-size:14px;line-height:22px;color:#454c48">{{msg}}</p></section>
+<section style="display:flex;flex-direction:column;gap:10px"><h2 style="margin:0;font-size:16px;line-height:24px">开口问</h2><div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px"><sc-for list="{{asks}}" as="q" hint-placeholder-count="4"><button onClick="{{q.go}}" disabled="{{noTable}}" style="{{askStyle}}">{{q.t}}</button></sc-for></div></section>
+<section style="margin-top:auto;border-top:1px solid #b9c0ba;padding-top:16px;display:flex;flex-direction:column;gap:6px"><h2 style="margin:0;font-size:16px;line-height:24px">这一屏现在做到哪了</h2><p style="margin:0;font-size:15px;line-height:24px;color:#2c332f">{{status}}</p></section>
+</aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+var E=(()=>{var _=Object.defineProperty;var fe=Object.getOwnPropertyDescriptor;var ce=Object.getOwnPropertyNames;var ue=Object.prototype.hasOwnProperty;var pe=(e,t)=>{for(var n in t)_(e,n,{get:t[n],enumerable:!0})},he=(e,t,n,s)=>{if(t&&typeof t=="object"||typeof t=="function")for(let l of ce(t))!ue.call(e,l)&&l!==n&&_(e,l,{get:()=>t[l],enumerable:!(s=fe(t,l))||s.enumerable});return e};var ge=e=>he(_({},"__esModule",{value:!0}),e);var Te={};pe(Te,{FULL:()=>j,RANKS:()=>K,add:()=>Y,advise:()=>ie,beats:()=>z,call:()=>ae,classify:()=>M,count:()=>v,deal:()=>Z,factsOf:()=>G,greedy:()=>U,handOf:()=>E,has:()=>C,hidden:()=>q,leftOf:()=>Q,list:()=>L,minus:()=>y,openTable:()=>se,rng:()=>T,same:()=>H,shuffle:()=>J,steps:()=>R,total:()=>O,turnOf:()=>D,viewOf:()=>W,zoneOf:()=>P});var K=["3","4","5","6","7","8","9","10","J","Q","K","A","2","小王","大王"],j=[4,4,4,4,4,4,4,4,4,4,4,4,4,1,1],de=()=>new Array(15).fill(0),v=e=>{let t=de();for(let n of e)t[n]++;return t},O=e=>e.reduce((t,n)=>t+n,0),y=(e,t)=>{let n=e.slice();for(let s of t)n[s]--;return n},L=e=>e.flatMap((t,n)=>new Array(t).fill(n)),C=(e,t)=>y(e,t).every(n=>n>=0),V=e=>e.length?e.slice().sort((t,n)=>t-n).map(t=>K[t]).join(" "):"不出";function T(e){let t=e>>>0;return()=>{t=t+1831565813>>>0;let n=Math.imul(t^t>>>15,1|t);return n=n+Math.imul(n^n>>>7,61|n)^n,((n^n>>>14)>>>0)/4294967296}}function J(e,t){let n=e.slice();for(let s=n.length-1;s>0;s--){let l=Math.floor(t()*(s+1));[n[s],n[l]]=[n[l],n[s]]}return n}var B=e=>e.every((t,n)=>t<=11&&(!n||t===e[n-1]+1));function M(e){let t=e.length,n=v(e),s=n.flatMap((r,a)=>r?[a]:[]);if(!t||n.some((r,a)=>r>j[a]))return null;let l=(r,a,p=1)=>({type:r,main:a,len:p,cards:e.slice().sort((f,o)=>f-o)});if(t===1)return l("single",s[0]);if(t===2)return s.length===1?l("pair",s[0]):n[13]&&n[14]?l("rocket",14):null;if(t===4&&s.length===1)return l("bomb",s[0]);if(t>=5&&s.length===t&&B(s))return l("straight",s[0],t);if(t>=6&&s.every(r=>n[r]===2)&&B(s))return l("pairs",s[0],s.length);for(let[r,a]of[[0,"triple"],[1,"triple1"],[2,"triple2"]]){if(t%(3+r))continue;let p=t/(3+r);for(let f=14;f>=0;f--){let o=Array.from({length:p},(i,g)=>f+g);if(o.some(i=>!(n[i]>=3))||p>1&&!B(o))continue;let d=n.slice();for(let i of o)d[i]-=3;if(!(r===2&&d.some(i=>i%2)))return l(a,f,p)}}let u=n.indexOf(4);if(u>=0&&t===6)return l("four2",u);if(u>=0&&t===8){let r=n.lastIndexOf(4),a=n.slice();if(a[r]-=4,a.every(p=>p%2===0))return l("four22",r)}return null}function z(e,t){return e?t?t.type==="rocket"?!1:e.type==="rocket"||e.type==="bomb"&&t.type!=="bomb"?!0:e.type===t.type&&e.len===t.len&&e.main>t.main:!0:!1}function X(e,t=null){let n=[],s=(o,d)=>new Array(d).fill(o),l=o=>!t||t.type===o,u=(o,d)=>o-d,r=(o,d,i,g)=>{let c={type:o,main:d,len:i,cards:g};z(c,t)&&n.push(c)},a=l("triple"),p=l("triple1"),f=l("triple2");for(let o=0;o<15;o++){let d=e[o];if(d){if(l("single")&&r("single",o,1,[o]),d>=2&&l("pair")&&r("pair",o,1,[o,o]),d>=3&&(a&&r("triple",o,1,[o,o,o]),p||f))for(let i=0;i<15;i++)i!==o&&(p&&e[i]>=1&&r("triple1",o,1,i<o?[i,o,o,o]:[o,o,o,i]),f&&e[i]>=2&&r("triple2",o,1,i<o?[i,i,o,o,o]:[o,o,o,i,i]));if(d===4){if(r("bomb",o,1,[o,o,o,o]),l("four2")){let i=e.flatMap((g,c)=>c!==o?s(c,g):[]).slice(0,2);i.length===2&&r("four2",o,1,[...s(o,4),...i].sort(u))}if(l("four22")){let i=e.flatMap((g,c)=>c!==o&&g>=2?[c]:[]).slice(0,2);i.length===2&&r("four22",o,1,[...s(o,4),...i.flatMap(g=>[g,g])].sort(u))}}}}e[13]&&e[14]&&r("rocket",14,1,[13,14]);for(let[o,d,i]of[[1,5,"straight"],[2,3,"pairs"],[3,2,"triple"]])if(!(o<3?!l(i):!(a||p||f)))for(let g=0;g<=11;g++)for(let c=g;c<=11&&e[c]>=o;c++){let x=c-g+1;if(x<d||t&&t.len!==x&&o<3)continue;let h=[];for(let m=g;m<=c;m++)for(let b=0;b<o;b++)h.push(m);if((o<3||a)&&r(i,g,x,h),o===3){let m=y(e,h),b=k=>{let S=M(k);S&&z(S,t)&&n.push(S)},A=m.flatMap((k,S)=>S>=g&&S<=c?[]:s(S,k)).slice(0,x);A.length===x&&b([...h,...A]);let $=m.flatMap((k,S)=>k>=2?[S]:[]).slice(0,x);$.length===x&&b([...h,...$.flatMap(k=>[k,k])])}}return n}function Z(e){let t=J(L(j),T(e));return[v(t.slice(0,20)),v(t.slice(20,37)),v(t.slice(37))]}function N(e,t){let n=j.map((s,l)=>s-e[l]);for(let s of t)n=y(n,s.cards);return n}function ee(e){return{bombs:["3","4","5","6","7","8","9","10","J","Q","K","A","2"].filter((n,s)=>e[s]===4),rocket:!!(e[13]&&e[14]),big:{大王:e[14],小王:e[13],2:e[12],A:e[11]},total:O(e)}}var me=e=>{let t=new Map;return(n,s)=>{let l=t.get(n);return l===void 0&&(t.size>=e&&(t=new Map),t.set(n,l=s())),l}},te=e=>{let t=new Map,n=0;return(s,l,u)=>{let r=t.get(l);r||t.set(l,r=new Map);let a=r.get(s);return a===void 0&&(a=u(),++n>e&&(t=new Map,n=1,t.set(l,r=new Map)),r.set(s,a)),a}},ye=me(6e4),we=te(6e4),xe=te(2e4),F=e=>{let t=0;for(let n=0;n<15;n++)t=t*5+e[n];return t},R=e=>ye(F(e),()=>ke(e)),be=["single","pair","triple","triple1","triple2","straight","pairs","bomb","rocket","four2","four22"],ne=e=>e?1+be.indexOf(e.type)+11*(e.main+15*e.len):0,I=(e,t)=>xe(F(e),ne(t),()=>X(e,t));function ke(e){let t=e.slice(),n=0,s=0;t[13]&&t[14]&&(t[13]=t[14]=0,n++);for(let r=0;r<13;r++)t[r]===4&&(t[r]=0,n++);for(let[r,a]of[[3,2],[1,5],[2,3]])for(let p=0;p<=11;p++){let f=p;for(;f<=11&&(r===1?t[f]===1||t[f]===2:t[f]>=r&&t[f]<4);)f++;if(f-p>=a&&(r!==1||t.slice(p,f).filter(o=>o===1).length>=4)){for(let o=p;o<f;o++)t[o]-=r;n++,r===3&&(s+=f-p),p=f}}let l=0,u=0;for(let r of t)r===3?(s++,n++):r===2?u++:r===1&&l++;return n+Math.max(0,l+u-s)}var oe=e=>e.type==="rocket"?40:e.type==="bomb"?30:e.main;function U(e){let{hand:t,prev:n,prevSeat:s,seat:l,left:u}=e,r=l===0?Math.min(u[1],u[2])<=2:u[0]<=2,a=l!==0&&s>0,p=a&&n&&(u[s]<=5||n.main>=8);return we(F(t)*8+(r?4:0)+(a?2:0)+(p?1:0),ne(n),()=>Me(e))}function Me(e){let{hand:t,prev:n,prevSeat:s,seat:l,left:u}=e,r=I(t,n),a=r.find(c=>c.cards.length===O(t));if(a)return a.cards;if(!r.length)return[];let p=l===0?[1,2]:[0],f=Math.min(...p.map(c=>u[c]))<=2,o=R(t),d=r.map(c=>({m:c,s:R(y(t,c.cards))+oe(c)*.06-(n?0:c.cards.length*.12)-(f&&!n&&c.cards.length>2?.5:0)+(f&&!n&&c.type==="single"?1-c.main*.12:0)})).sort((c,x)=>c.s-x.s);if(!n)return d[0].m.cards;if(l!==0&&s!==0&&(u[s]<=5||n.main>=8))return[];let i=d.filter(c=>c.m.type!=="bomb"&&c.m.type!=="rocket");if(i.length&&(f||R(y(t,i[0].m.cards))<=o))return f?i[i.length-1].m.cards:i[0].m.cards;let g=d.find(c=>c.m.type==="bomb"||c.m.type==="rocket");return g&&p.includes(s)&&(f||o<=3)?g.m.cards:[]}function ve(e,t,n,s){e=e.slice();for(let l=0;l<200;l++){let u=s===t?null:n,r=U({seat:t,hand:e[t],prev:u,prevSeat:u?s:-1,left:e.map(O)});if(r.length&&(e[t]=y(e[t],r),n=M(r),s=t,!O(e[t])))return t;t=(t+1)%3}return-1}var Oe=(e,t)=>e===0?t===0:t===1||t===2;function $e(e,t,n){let{seat:s,left:l,hand:u}=t,r=(s+1)%3,a=(s+2)%3,p=J(e,n),f=[];f[s]=u,f[r]=new Array(15).fill(0),f[a]=new Array(15).fill(0);for(let o=0;o<p.length;o++)f[o<l[r]?r:a][p[o]]++;return f}function Se(e,t){let{hand:n,prev:s}=e,l=r=>r.join(),u=I(n,s).map(r=>({c:r.cards,s:R(y(n,r.cards))+oe(r)*.05-r.cards.length*.1})).sort((r,a)=>r.s-a.s).slice(0,t).map(r=>r.c);return[...new Map([U(e),...s?[[]]:[],...u].map(r=>[l(r),r])).values()]}function*Ae(e,t,{samples:n=400,width:s=16}={}){let{hand:l,prev:u,prevSeat:r,seat:a,log:p}=e,f=I(l,u).find(h=>h.cards.length===O(l));if(f)return[{cards:f.cards,rate:1,n:0}];let o=Se(e,s).map(h=>({cards:h,won:0,n:0}));if(o.length===1)return[{cards:o[0].cards,rate:null,n:0}];let d=L(N(l,p)),i=o,g=Math.ceil(Math.log2(o.length)),c=n/g;for(let h=0;h<g;h++){let m=Math.round(c*Math.min(4,i.length/o.length));for(let b=0;b<m;b++){let A=$e(d,e,t);for(let $ of o){let k=A.slice();k[a]=y(l,$.cards),$.n++,Oe(a,ve(k,(a+1)%3,$.cards.length?M($.cards):u,$.cards.length?a:r))&&$.won++}yield}o=o.slice().sort((b,A)=>A.won/A.n-b.won/b.n).slice(0,Math.max(2,Math.ceil(o.length/2)))}let x=i.filter(h=>!o.includes(h)).sort((h,m)=>m.won/m.n-h.won/h.n);return[...o.sort((h,m)=>m.won/m.n-h.won/h.n),...x].map(h=>({cards:h.cards,rate:h.won/h.n,n:h.n}))}function re(e,t,n){let s=Ae(e,t,n);for(;;){let l=s.next();if(l.done)return l.value}}var se=({me:e,hand:t})=>({me:e,start:t.slice(),log:[]}),D=e=>e.log.length%3,P=(e,t)=>["me","right","left"][(t-e.me+3)%3],je=e=>e.reduce((t,n)=>{for(let s of n.cards)t[s]++;return t},new Array(15).fill(0)),E=e=>{let t=je(e.log.filter(n=>n.seat===e.me));return e.start.map((n,s)=>n-t[s])},Q=e=>[20,17,17].map((t,n)=>t-e.log.reduce((s,l)=>s+(l.seat===n?l.cards.length:0),0));function ze(e){for(let t=e.log.length-1;t>=Math.max(0,e.log.length-2);t--)if(e.log[t].cards.length)return{prev:M(e.log[t].cards),prevSeat:e.log[t].seat};return{prev:null,prevSeat:-1}}var W=e=>({seat:e.me,hand:E(e),...ze(e),log:e.log.slice(),left:Q(e)}),q=e=>N(e.start,e.log.filter(t=>t.seat!==e.me)),G=e=>({...ee(q(e)),left:Q(e)}),Y=(e,t,n=!1)=>({...e,log:[...e.log,{seat:D(e),cards:t.slice().sort((s,l)=>s-l),...n?{sure:n}:{}}]}),H=(e,t)=>e.length===t.length&&v(e).join()===v(t).join();var Ke=(e,t)=>T(F(t.hand)%2147483647+e.log.length*7919),Re=e=>({cards:e[0].cards,rate:e[0].rate,second:e[1]||null});function ie(e,t){let n=W(e);return Re(re(n,Ke(e,n),t))}var w=e=>K[e],le={single:e=>e.main>12?w(e.main):`一张${w(e.main)}`,pair:e=>`一对${w(e.main)}`,bomb:e=>`${w(e.main)}炸弹`,rocket:()=>"王炸",straight:e=>`${w(e.main)}到${w(e.main+e.len-1)}顺子`,pairs:e=>`${w(e.main)}到${w(e.main+e.len-1)}连对`},Le=e=>e.len>1?`${w(e.main)}到${w(e.main+e.len-1)}飞机`:`三张${w(e.main)}`;function ae(e){if(!e.length)return"不出";let t=M(e);if(le[t.type])return le[t.type](t);let n=t.type.startsWith("four")?[t.main]:Array.from({length:t.len},(u,r)=>t.main+r),s=t.type.startsWith("four")?4:3,l=e.slice();for(let u of n)for(let r=0;r<s;r++)l.splice(l.indexOf(u),1);return(s===4?`四张${w(t.main)}`:Le(t))+(l.length?`带${V(l)}`:"")}return ge(Te);})();
+
+const G = '#40ff5e';
+const SIDE = { left: '左边', right: '右边', me: '你' };
+const CONFUSE = { 0: 2, 2: 0, 3: 6, 6: 3, 5: 9, 9: 5 };
+const optStyle = (on) => 'display:flex;align-items:center;min-height:36px;box-sizing:border-box;padding:4px 14px;border-radius:12px;font-size:18px;font-weight:700;line-height:24px;border:' + (on ? '2px solid #40ff5e;background:rgba(64,255,94,0.4);color:#40ff5e' : '1px solid rgba(64,255,94,0.6);background:transparent;color:#40ff5e');
+const tileStyle = (n) => 'box-sizing:border-box;display:flex;align-items:center;justify-content:center;height:40px;border:1px solid rgba(64,255,94,0.6);border-radius:6px;color:#40ff5e;font-weight:700;' + (n > 10 ? 'width:36px;font-size:17px' : 'width:38px;font-size:20px');
+const cellStyle = (n) => 'box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;height:62px;border-radius:8px;' + (n === 4 ? 'border:2px solid #40ff5e;' : 'border:1px solid rgba(64,255,94,0.4);') + (n ? 'color:#40ff5e' : 'color:rgba(64,255,94,0.6)');
+const KING = (r) => (r === 13 ? '小' : r === 14 ? '大' : E.RANKS[r]);
+// 眼镜画面只有这一种结构：标题行、主句、牌、选项、记牌格、说明、手势提示
+function hud(o) {
+  const tiles = (o.tiles || []).map((r) => ({ t: r === -1 ? '?' : KING(r), style: tileStyle((o.tiles || []).length) }));
+  return {
+    title: o.title, tag: o.tag || '', big: o.big || '', hasBig: !!o.big, tiles, hasTiles: tiles.length > 0,
+    options: (o.options || []).map((t, i) => ({ t, style: optStyle(i === (o.pick || 0)) })), hasOptions: !!(o.options && o.options.length),
+    grid: (o.grid || []).map((n, r) => ({ r: r === 13 ? '小王' : r === 14 ? '大王' : E.RANKS[r], n: n ? String(n) : '0', style: cellStyle(n) })), hasGrid: !!o.grid,
+    lines: (o.lines || []).map((t) => ({ t })), hasLines: !!(o.lines && o.lines.length), foot: o.foot || '', hasFoot: !!o.foot,
+  };
+}
+const bigCards = (f, h) => { const k = (n, r) => (h[r] ? '在你手里' : f.big[n] ? '还没出' : '已出'); return `外面还有 ${f.big[2]} 张 2；大王${k('大王', 14)}，小王${k('小王', 13)}`; };
+const SCREENS = {
+  start: (p) => hud({ title: '桌游高手', tag: '斗地主', big: '同桌都知道你在用吗？', options: ['都知道，开始', '先不用'], pick: p, lines: ['只用于练习、教学和大家都同意的娱乐局。'], foot: '前后滑 选择　单击 确认' }),
+  off: () => hud({ title: '桌游高手', big: '没有开始，摄像头没打开', foot: '单击 重新来' }),
+  fan: () => hud({ title: '认手牌', tag: '应有 17 张', big: '把手牌展开成扇形', lines: ['每张都露出左上角的数字。'], foot: '单击 看一眼' }),
+  short: (tiles) => hud({ title: '认手牌', tag: '应有 17 张', big: '认到 16 张，少 1 张', tiles, lines: ['有牌被挡住了，再展开一点。'], foot: '单击 重看' }),
+  hand: (tiles) => hud({ title: '认手牌', tag: '17 张', big: '17 张齐了，对吗？', tiles, foot: '单击 对　后滑 重看' }),
+  role: (p, h) => hud({ title: '叫地主', tag: '你来定', big: '最后谁是地主？', options: ['我', '左边', '右边'], pick: p, lines: [`你的牌：2 有 ${h[12]} 张，${h[13] && h[14] ? '有双王' : h[14] ? '有大王' : h[13] ? '有小王' : '没有王'}，大约 ${E.steps(h)} 手出完`], foot: '前后滑 选择　单击 确认' }),
+  watch: (who, left, last) => hud({ title: `看${who}出牌`, tag: left, lines: [last], foot: '前滑 记牌　后滑 改账' }),
+  doubt: (who, opts, p) => hud({ title: '没看清', tag: '看了 3 次', big: `${who}出的是哪个？`, options: opts, pick: p, foot: '前后滑 选择　单击 确认' }),
+  mine: (o) => hud({ title: '轮到你', tag: o.left, big: o.cards.length ? `出 ${E.call(o.cards)}` : '不出', tiles: o.cards, lines: [o.why, o.big, o.second], foot: '前滑 记牌　后滑 改账' }),
+  differ: (say, p) => hud({ title: '和建议不同', tag: '看了 2 次', big: `你出的是 ${say}？`, options: ['对，记下', '不是，拿回来'], pick: p, foot: '前后滑 选择　单击 确认' }),
+  book: (rem) => hud({ title: '还没露面的牌', tag: `共 ${E.total(rem)} 张`, grid: rem, lines: ['左右两家合计。具体在谁手里，只能猜。'], foot: '双击 返回' }),
+  ask: (q, a) => hud({ title: '你问', tag: q, big: a[0], lines: a.slice(1), foot: '双击 返回' }),
+  fix: (opts, p) => hud({ title: '改账', tag: '最近 3 手', big: '哪一手记错了？', options: opts, pick: p, foot: '前后滑 选择　单击 重看　双击 返回' }),
+  same: (t) => hud({ title: '改账', big: '重看过，没有变化', lines: [t], foot: '双击 返回' }),
+  end: (o) => hud({ title: '这局结束', tag: o.tag, big: o.big, lines: o.lines, foot: '单击 再来一局' }),
+};
+
+const btn = (off, dark) => `min-height:48px;padding:0 8px;border-radius:8px;font-family:inherit;font-size:16px;font-weight:500;` + (off ? 'border:1px solid #b9c0ba;background:transparent;color:#656d68;cursor:default' : `border:1px solid #161a18;cursor:pointer;` + (dark ? 'background:#161a18;color:#fff' : 'background:#fff;color:#161a18'));
+const pile = (cards) => { const gap = cards.length > 1 ? Math.min(40, (320 - 64) / (cards.length - 1)) : 0; return cards.map((r, i) => ({ t: E.RANKS[r], style: `box-sizing:border-box;flex:none;width:64px;height:90px;margin-left:${i ? gap - 64 : 0}px;padding:5px 6px;border-radius:6px;background:#f7f6f1;border:1px solid #8a8f8a;color:${r === 14 ? '#b3261e' : '#1b1f1d'};font-weight:700;font-size:${r > 12 ? 14 : 22}px;line-height:26px;text-align:left` })); };
+const ASKS = ['大王出了没？', '还有几张 2？', '外面有炸弹吗？', '该我出什么？'];
+class Component extends DCLogic {
+  constructor(p) { super(p); this.seed = 7; this.state = this.fresh(7); }
+  fresh(seed) {
+    const d = E.shuffle(E.list(E.FULL), E.rng(seed));
+    return { phase: 'start', pick: 0, over: null, seed, d17: E.count(d.slice(0, 17)), rest: d.slice(17), t: null, hands: null, sel: [], adv: null, msg: '', asked: 0, mine: 0, same: 0, doubted: false, shown: [], pend: null };
+  }
+  componentWillUnmount() { clearTimeout(this.timer); }
+  later(f, ms) { clearTimeout(this.timer); this.timer = setTimeout(() => (this.state.over ? this.later(f, 400) : f()), ms); }
+  begin(who) {                       // who：0 我、1 左边、2 右边 是地主
+    const s = this.state, bottom = s.rest.slice(34), me = [0, 1, 2][who], L = s.rest.slice(0, 17), R = s.rest.slice(17, 34);
+    const by = { me: E.list(s.d17), left: L, right: R }; by[['me', 'left', 'right'][who]] = by[['me', 'left', 'right'][who]].concat(bottom);
+    const t = E.openTable({ me, hand: E.count(by.me) }), hands = [0, 1, 2].map((i) => E.count(by[E.zoneOf(t, i)]));
+    this.setState({ t, hands, bottom, pick: 0, ...this.next(t, hands) });
+  }
+  next(t, hands) {                   // 下一步的状态，和入账一起一次改完
+    const won = hands.findIndex((h) => !E.total(h));
+    if (won >= 0) return { phase: 'end', won };
+    if (E.turnOf(t) === t.me) return { phase: 'mine', adv: E.advise(t, { samples: 40, width: 8 }), msg: '点手牌可以选牌。' };
+    this.later(() => this.opponent(), 1300); return { phase: 'watch', msg: '' };
+  }
+  opponent() {
+    const { t, hands } = this.state, seat = E.turnOf(t), v = E.viewOf(t), cards = E.greedy({ ...v, seat, hand: hands[seat], prevSeat: v.prevSeat }) || [];
+    this.setState({ pend: cards });   // 牌先落到桌上，眼镜再认
+    const m = cards.length ? E.classify(cards) : null, odd = m && ['single', 'pair', 'triple'].includes(m.type) && CONFUSE[m.main] !== undefined;
+    if (odd && !this.state.doubted) { const wrong = cards.map(() => CONFUSE[m.main]); return this.later(() => this.setState({ phase: 'doubt', doubted: true, asked: this.state.asked + 1, pick: 0, opts: [wrong, cards] }), 1200); }
+    this.later(() => this.commit(cards), 1100);
+  }
+  commit(cards, extra) {
+    const { t, hands } = this.state, seat = E.turnOf(t), h = hands.slice(); h[seat] = E.minus(h[seat], cards);
+    const n = E.add(t, cards);
+    this.setState({ t: n, hands: h, pend: null, sel: [], pick: 0, note: '', ...(extra || {}), ...this.next(n, h) });
+  }
+  play(cards) {
+    const s = this.state; if (s.phase !== 'mine') return;
+    const prev = E.viewOf(s.t).prev, m = cards.length ? E.classify(cards) : null;
+    if (cards.length ? !m || !E.beats(m, prev) : !prev) return this.setState({ msg: cards.length ? '这手牌不合规，换一手。' : prev ? '' : '这轮你先出，不能不出。' });
+    if (E.same(cards, s.adv.cards)) return this.commit(cards, { mine: s.mine + 1, same: s.same + 1 });
+    this.setState({ phase: 'differ', pend: cards, pick: 0, msg: '', asked: s.asked + 1 });
+  }
+  slide(d) {
+    const s = this.state, n = this.count(); if (n) return this.setState({ pick: (s.pick + d + n) % n });
+    if (s.over) return;
+    if (s.phase === 'hand' && d < 0) return this.setState({ phase: 'short' });
+    if (!['watch', 'mine'].includes(s.phase)) return;
+    if (d > 0) this.setState({ over: 'book' }); else if (s.t.log.length) this.setState({ over: 'fix', pick: 0 }); else this.setState({ msg: '还没有出牌记录可改。' });
+  }
+  count() { const s = this.state; if (s.over) return s.over === 'fix' ? Math.min(3, s.t.log.length) : 0; return { start: 2, role: 3, doubt: 2, differ: 2 }[s.phase] || 0; }
+  tap() {
+    const s = this.state;
+    if (s.over === 'fix') return this.setState({ over: 'same' }); if (s.over) return;
+    if (s.phase === 'start') return this.setState({ phase: s.pick ? 'off' : 'fan', pick: 0 });
+    if (s.phase === 'off') return this.setState({ phase: 'start', pick: 0 });
+    if (s.phase === 'fan') return this.setState({ phase: 'short' });
+    if (s.phase === 'short') return this.setState({ phase: 'hand' });
+    if (s.phase === 'hand') return this.setState({ phase: 'role', pick: 0 });
+    if (s.phase === 'role') return this.begin(s.pick);
+    if (s.phase === 'doubt') { const right = s.opts[1]; return this.commit(right, { note: s.pick ? '' : '桌上其实是另一个。真机会按你说的记，试玩里先替你改对。' }); }
+    if (s.phase === 'differ') return s.pick ? this.setState({ phase: 'mine', pend: null, pick: 0, sel: [] }) : this.commit(s.pend, { mine: s.mine + 1 });
+    if (s.phase === 'end') { clearTimeout(this.timer); return this.setState({ ...this.fresh(s.seed + 1), won: undefined }); }
+  }
+  dbl() { if (this.state.over) this.setState({ over: null, pick: 0 }); }
+  name(seat) { return SIDE[E.zoneOf(this.state.t, seat)]; }
+  line(x) { return `${this.name(x.seat)} ${E.call(x.cards)}`; }
+  answer(i) {
+    const s = this.state, rem = E.hidden(s.t), f = E.factsOf(s.t), h = E.handOf(s.t);
+    if (i === 0) return h[14] ? ['在你手里'] : rem[14] ? ['还没出', '可能在左边，也可能在右边。'] : ['已经出了'];
+    if (i === 1) return [`外面还有 ${rem[12]} 张`, `你手里有 ${h[12]} 张。`];
+    if (i === 2) { const b = f.bombs.concat(f.rocket ? ['王炸'] : []); return b.length ? [`可能有 ${b.length} 种`, b.join('、') + '。四张都没露面，不一定在一个人手里。'] : ['没有了', '每种牌都至少露过一张，双王也不齐。']; }
+    if (E.turnOf(s.t) !== s.t.me || !s.adv) return ['还没轮到你', '轮到你时我会说。'];
+    return [s.adv.cards.length ? `出 ${E.call(s.adv.cards)}` : '不出'];
+  }
+  screen() {
+    const s = this.state, S = SCREENS;
+    if (s.over === 'book') return S.book(E.hidden(s.t));
+    if (s.over === 'fix') return S.fix(s.t.log.slice(-3).reverse().map((x) => this.line(x)), s.pick);
+    if (s.over === 'same') return S.same('这手已经和桌上一致。');
+    if (typeof s.over === 'number') return S.ask(ASKS[s.over], this.answer(s.over));
+    const tiles = E.list(s.d17), left = s.t ? ['left', 'right'].map((z) => { const seat = [0, 1, 2].find((i) => E.zoneOf(s.t, i) === z); return `${z === 'left' ? '左' : '右'}剩 ${E.leftOf(s.t)[seat]}`; }).join('　') : '';
+    if (s.phase === 'short') return S.short(tiles.filter((_, i) => i !== 9));
+    if (s.phase === 'hand') return S.hand(tiles);
+    if (s.phase === 'role') return S.role(s.pick, s.d17);
+    if (s.phase === 'watch') { const l = s.t.log[s.t.log.length - 1]; return S.watch(this.name(E.turnOf(s.t)), left, l ? `已记下：${this.line(l)}` : `底牌：${s.bottom.slice().sort((a, b) => a - b).map((r) => E.RANKS[r]).join('、')}`); }
+    if (s.phase === 'doubt') return S.doubt(this.name(E.turnOf(s.t)), s.opts.map((c) => E.call(c)), s.pick);
+    if (s.phase === 'differ') return S.differ(E.call(s.pend), s.pick);
+    if (s.phase === 'mine') {
+      const v = E.viewOf(s.t), a = s.adv, on = v.prev && s.t.log.filter((x) => x.cards.length).pop(), b = a.second;
+      const mate = on && s.t.me !== 0 && on.seat !== 0;
+      return S.mine({ left, cards: a.cards, why: !on ? '这轮你先出' : a.cards.length ? `压${this.name(on.seat)}的${E.call(on.cards)}` : `${this.name(on.seat)}${mate ? '（队友）' : ''}出了${E.call(on.cards)}`, big: bigCards(E.factsOf(s.t), E.handOf(s.t)), second: b ? `备选：${E.call(b.cards)}${a.rate !== null && a.rate - b.rate < 0.05 ? '，两种差不多' : ''}` : '只有这一种选择' });
+    }
+    if (s.phase === 'end') { const win = (s.won === 0) === (s.t.me === 0); return S.end({ tag: s.won === 0 ? '地主赢' : '农民赢', big: win ? '你赢了' : '这局输了', lines: [`你出了 ${s.mine} 手，${s.same} 手和建议一样`, `问了你 ${s.asked} 次，其余自动记下`] }); }
+    return S[s.phase](s.pick);
+  }
+  status() {
+    const s = this.state, o = s.over;
+    if (typeof o === 'number') return '回答由仓库里的账本算出。语音唤醒还没有接上。';
+    if (o === 'book') return '张数由仓库里的账本实时算出。这个画面是新设计。';
+    if (o) return '账本能改早先记错的一手。手动改账的入口是设想。';
+    return { start: '设想，还没做。', off: '设想，还没做。', fan: '还没做成。真实手牌照片认全的比例很低。', short: '还没做成。真实手牌照片认全的比例很低。', hand: '还没做成。真实手牌照片认全的比例很低。', role: '设想。叫地主还没做，这里只让你说结果。',
+      watch: '记账和核对已有程序。真实照片认牌还不稳，何时拍照也没定。这里的识别是模拟的。', doubt: '“看不准就问你”的规则已有。画面是新设计。', mine: '建议由仓库里的推演程序现算，对手是简单电脑牌手。', differ: '“和建议不同就再问”的规则已有。画面是新设计。', end: '设想，还没做。' }[s.phase];
+  }
+  renderVals() {
+    const s = this.state, t = s.t, pre = !t, mine = s.phase === 'mine' && !s.over;
+    const h = pre ? s.d17 : s.hands[t.me], held = E.list(s.phase === 'differ' ? E.minus(h, s.pend) : h).reverse(), show = !['start', 'off'].includes(s.phase);
+    const step = Math.min(52, 900 / Math.max(1, held.length)), tight = ['fan', 'short'].includes(s.phase);
+    const hand = !show ? [] : held.map((r, i) => { const on = s.sel.includes(i); return { t: E.RANKS[r], on, label: `手牌 ${E.RANKS[r]}`, tap: () => mine && this.setState({ sel: on ? s.sel.filter((x) => x !== i) : [...s.sel, i], msg: '' }),
+      style: `box-sizing:border-box;flex:none;width:96px;height:180px;margin-left:${i ? step - 96 - (tight && i === 8 ? 34 : 0) : 0}px;margin-top:${on ? 0 : 24}px;padding:8px 0 0 8px;border:1px solid #8a8f8a;border-radius:8px;background:#f7f6f1;color:${r === 14 ? '#b3261e' : '#1b1f1d'};font-family:inherit;font-weight:700;font-size:${r > 12 ? 16 : 28}px;line-height:32px;text-align:left;vertical-align:top;display:flex;align-items:flex-start;cursor:${mine ? 'pointer' : 'default'}` }; });
+    const at = (z) => { if (pre) return []; const seat = [0, 1, 2].find((i) => E.zoneOf(t, i) === z); if (s.pend && E.turnOf(t) === seat) return pile(s.pend); if (E.turnOf(t) === seat) return []; const l = t.log.slice(-2).find((x) => x.seat === seat); return l ? pile(l.cards) : []; };
+    const nm = (z) => { if (pre) return SIDE[z]; const seat = [0, 1, 2].find((i) => E.zoneOf(t, i) === z), l = t.log.slice(-2).find((x) => x.seat === seat); const passed = (s.pend && E.turnOf(t) === seat && !s.pend.length) || (E.turnOf(t) !== seat && l && !l.cards.length); return `${SIDE[z]}（${seat === 0 ? '地主' : '农民'}）剩 ${E.total(s.hands[seat])} 张${passed ? '，不出' : ''}`; };
+    return {
+      h: this.screen(), hand, pileL: at('left'), pileR: at('right'), pileM: at('me'), leftName: nm('left'), rightName: nm('right'), myName: pre ? '' : nm('me'),
+      fwd: () => this.slide(1), back: () => this.slide(-1), tap: () => this.tap(), dbl: () => this.dbl(),
+      follow: () => mine && this.play(s.adv.cards), playSel: () => mine && (s.sel.length ? this.play(s.sel.map((i) => held[i])) : this.setState({ msg: '先点手牌选牌。' })), pass: () => mine && this.play([]),
+      notMine: !mine, noTable: pre || !['watch', 'mine'].includes(s.phase), primaryStyle: btn(!mine, true), actStyle: btn(!mine), askStyle: btn(pre || !['watch', 'mine'].includes(s.phase)) + ';font-size:15px',
+      asks: ASKS.map((q, i) => ({ t: q, go: () => { if (this.state.t && ['watch', 'mine'].includes(this.state.phase)) this.setState({ over: i, pick: 0 }); } })),
+      msg: s.note || s.msg || (pre ? '还没开打，先用上面的手势走完开局。' : ''), status: this.status(),
+    };
+  }
+}
+
+</script>
+</body>
+</html>

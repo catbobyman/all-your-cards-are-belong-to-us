@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>开口问｜桌游高手原型</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+body{margin:0}
+button:focus-visible{outline:3px solid #f2b366;outline-offset:2px}
+html,body{height:100%;overflow:hidden;background:#000}#board{position:absolute;left:0;top:0;width:960px;height:704px;transform-origin:0 0}</style>
+</head>
+<body>
+<div id="board" data-w="960" data-h="704"></div>
+<template id="tpl"><div style="position:relative;width:960px;height:704px;overflow:hidden;background:#000;color:#40ff5e;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+<div style="position:absolute;left:0;top:0;width:480px;height:352px;transform:scale(2);transform-origin:0 0">
+<div style="position:absolute;inset:0;box-sizing:border-box;padding:14px 16px 12px;display:flex;flex-direction:column;align-items:center;text-align:center"><span style="font-size:18px;font-weight:700;line-height:26px">你问：大王出了没？</span><div style="flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px"><div style="display:flex;justify-content:center;padding:4px 0 8px"><span style="position:relative;box-sizing:border-box;flex:none;display:block;overflow:hidden;width:72px;height:102px;margin-left:0px;border-radius:9px;transform:translateY(0px) rotate(0deg);background:#000;color:#40ff5e;border:2px solid rgba(64,255,94,0.9);"><span style="position:absolute;left:0;right:0;bottom:0;height:0%;background:rgba(64,255,94,0.34)"></span><span style="position:absolute;left:7px;top:3px;font-family:'Saira Extra Condensed','Arial Narrow','Noto Sans SC',sans-serif;font-weight:700;font-size:24px;line-height:36px">大王</span><svg aria-hidden="true" viewBox="0 0 32 32" style="position:absolute;right:7px;bottom:7px;width:46px;height:46px"><path d="" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path><path d="M8 16a8 8 0 1 0 16 0a8 8 0 1 0 -16 0M16.0 0.5L18.0 5.6L14.0 5.6ZM27.0 5.0L24.8 10.1L21.9 7.2ZM31.5 16.0L26.4 18.0L26.4 14.0ZM27.0 27.0L21.9 24.8L24.8 21.9ZM16.0 31.5L14.0 26.4L18.0 26.4ZM5.0 27.0L7.2 21.9L10.1 24.8ZM0.5 16.0L5.6 14.0L5.6 18.0ZM5.0 5.0L10.1 7.2L7.2 10.1Z" fill="currentColor"></path></svg></span></div><div style="font-size:32px;font-weight:900;line-height:40px;text-wrap:balance">还没出</div><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:18px;line-height:26px">左边约6成，右边约4成，只是推测</span></div></div><span style="font-size:15px;line-height:22px;color:rgba(64,255,94,0.85)">双击 返回</span></div>
+
+
+</div>
+</div></template>
+<script src="runtime.js"></script>
+<script>
+
+class Component extends DCLogic { renderVals() { return {}; } }
+
+startBoard(Component);
+</script>
+</body>
+</html>
